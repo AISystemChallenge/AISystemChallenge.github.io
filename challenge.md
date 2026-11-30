@@ -89,7 +89,7 @@ excerpt:
 ### Competition Evaluation
 * The competition aims to maximize inference throughput (QPS) in the benchmark environment designated by the organizers, using the AI Serving Framework source code submitted by each team.
 
-* **1. Stage 1 Performance Evaluation**
+* ##### 1. Stage 1 Performance Evaluation
   * **Evaluation Criteria:** Only results that meet the SLO requirements specified by the organizers and achieve an accuracy level of at least 95% relative to the Baseline will be considered valid.
   * **Ranking:** Valid evaluation results will be ranked on the Leaderboard in descending order of QPS.
   * **Leaderboard Operation:** Evaluation results will be published starting December 10, 2026, and updated periodically (results will become private after December 20).
@@ -98,7 +98,7 @@ excerpt:
 
 ※ For detailed competition evaluation rules and restrictions, please refer to <a href="https://aisystemchallenge.github.io/rules/">Rules</a>.
 
-* **2. Stage 2 Presentation Evaluation**
+* ##### 2. Stage 2 Presentation Evaluation
   * ① Selection of Teams for Evaluation
     * Selection Criteria: Based on the Stage 1 evaluation results, the organizers will verify the validity of the results and compliance with competition rules, then select teams in descending order of QPS from among those that pass verification.
     * Teams Selected: Top eight teams
@@ -109,7 +109,7 @@ excerpt:
 
     ※ Details regarding the presentation schedule and submission materials will be provided separately to the selected teams.
 
-* **3. Final Ranking**
+* ##### 3. Final Ranking
   * Final rankings will be determined by combining the scores from the Stage 1 Performance Evaluation (QPS) and the Stage 2 Presentation Evaluation (technical excellence, implementation completeness, etc.).
 <hr>
 
