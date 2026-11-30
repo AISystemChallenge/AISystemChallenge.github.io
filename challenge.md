@@ -25,6 +25,7 @@ excerpt:
   
 * ##### 2. 참가 형태
   개인 또는 팀으로 참가할 수 있으며, 팀은 최대 3명까지 구성할 수 있습니다. <br>
+  
   ※ 개인 또는 팀당 1개의 결과물만 제출할 수 있으며, 동일인이 개인 또는 복수 팀에 중복하여 참가할 수 없습니다.
 <hr>
 
@@ -66,7 +67,8 @@ excerpt:
 * ##### To participate in the Samsung AI System Challenge, please click Submission and complete the registration form.
   * <a href="https://flat-river-ab49.samsung-aisc.workers.dev/form/register">Submission</a>
   * <a href="https://github.com/AISystemChallenge/submission-guide">Go to the Submission Guide (GitHub)</a> 
-  <div style="margin-top: 0px;">※ Registration may close early depending on operational circumstances.</div>
+  
+  ※ Registration may close early depending on operational circumstances.
 <hr>
 
 ### Eligibility
@@ -75,10 +77,12 @@ excerpt:
   ※ Participants must meet all the following requirements (as of December 1, 2026):
   1. They must be enrolled at a university in South Korea and must not be deferring graduation.
   2. They must not be employed by a company or research institute (including individuals undergoing academic training and student researchers affiliated with companies or government-funded research institutes). 
-  <div style="margin-top: 0px;">※ Teams shortlisted for awards must submit proof of enrollment or equivalent supporting documentation to verify their eligibility.</div>
+  
+  ※ Teams shortlisted for awards must submit proof of enrollment or equivalent supporting documentation to verify their eligibility.
   
 * ##### 2. Participation Format
   Participants may enter individually or in teams of up to three members. <br>
+  
   ※ Each individual or team may submit only one entry. No person may participate both individually and as a team member or as a member of multiple teams.
 <hr>
 
