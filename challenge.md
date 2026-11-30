@@ -15,7 +15,7 @@ excerpt:
 <hr>
 
 ### 참가 자격
-* ##### 1. 참가 대상
+* ##### 참가 대상
   '26년 12월 1일 기준 국내 대학에 재학 중인 대학생 및 대학원생(만 14세 이상) <br>
   ※ 참가자는 아래 조건을 모두 충족해야 합니다. ('26년 12월 1일 기준)
   1. 국내 대학에 재학 중인 학생으로, 졸업유예 상태가 아니어야 합니다.
@@ -23,7 +23,7 @@ excerpt:
      
   ※ 최종 수상 후보 팀은 참가 자격 확인을 위해 재학증명서 또는 대체 증빙서류를 제출해야 합니다.
   
-* ##### 2. 참가 형태
+* ##### 참가 형태
   개인 또는 팀으로 참가할 수 있으며, 팀은 최대 3명까지 구성할 수 있습니다. <br>
   
   ※ 개인 또는 팀당 1개의 결과물만 제출할 수 있으며, 동일인이 개인 또는 복수 팀에 중복하여 참가할 수 없습니다.
@@ -32,7 +32,7 @@ excerpt:
 ### 대회 운영
 * 본 대회는 각 팀이 제출한 AI Serving Framework 소스코드를 기반으로, 사무국에서 지정한 벤치마크 환경에서 추론 처리량(QPS)을 극대화하는 것을 목표로 합니다.
 
-* ##### 1. 1차 성능 평가
+* ##### 1차 성능 평가
   * **평가 기준:** 사무국이 지정한 SLO를 충족하고, Baseline 대비 95% 이상의 정확도를 확보한 경우에 한하여 유효한 평가 결과로 인정
   * **순위 산정:** 유효한 평가 결과를 대상으로 QPS가 높은 순서대로 리더보드 순위 산정
   * **리더보드 운영:** 2026년 12월 10일부터 평가 결과 공개 및 주기적 업데이트(12월 20일 이후 비공개 전환)
@@ -41,7 +41,7 @@ excerpt:
 
 ※ 대회 평가규칙 및 제약사항에 대한 자세한 내용은 <a href="https://aisystemchallenge.github.io/rules/">Rules</a>를 참고해 주시기 바랍니다.
 
-* ##### 2. 2차 발표 평가
+* ##### 2차 발표 평가
   * ① 평가 대상 선정
     * 선정 기준: 1차 평가 결과를 바탕으로 사무국에서 평가 결과의 유효성 및 대회 규칙 준수 여부를 검증하고, 이상이 없는 팀 중 QPS가 높은 순서대로 선정
     * 선정 대상: 상위 8개 팀
@@ -52,7 +52,7 @@ excerpt:
 
     ※ 발표 일정 및 제출물에 대한 세부 사항은 선정된 팀에 별도 안내할 예정입니다.
 
-* ##### 3. 최종 순위 결정
+* ##### 최종 순위 결정
   * 1차 성능 평가(QPS)와 2차 발표 평가(기술적 우수성, 구현 완성도 등)의 점수를 종합하여 최종 순위 결정
 <hr>
 
@@ -72,7 +72,7 @@ excerpt:
 <hr>
 
 ### Eligibility
-* ##### 1. Eligible Participants
+* ##### Eligible Participants
   Undergraduate and graduate students currently enrolled at universities in South Korea as of December 1, 2026 (aged 14 or older). <br>
   ※ Participants must meet all the following requirements (as of December 1, 2026):
   1. They must be enrolled at a university in South Korea and must not be deferring graduation.
@@ -80,7 +80,7 @@ excerpt:
   
   ※ Teams shortlisted for awards must submit proof of enrollment or equivalent supporting documentation to verify their eligibility.
   
-* ##### 2. Participation Format
+* ##### Participation Format
   Participants may enter individually or in teams of up to three members. <br>
   
   ※ Each individual or team may submit only one entry. No person may participate both individually and as a team member or as a member of multiple teams.
@@ -89,7 +89,7 @@ excerpt:
 ### Competition Evaluation
 * The competition aims to maximize inference throughput (QPS) in the benchmark environment designated by the organizers, using the AI Serving Framework source code submitted by each team.
 
-* ##### 1. Stage 1 Performance Evaluation
+* ##### Stage 1 Performance Evaluation
   * **Evaluation Criteria:** Only results that meet the SLO requirements specified by the organizers and achieve an accuracy level of at least 95% relative to the Baseline will be considered valid.
   * **Ranking:** Valid evaluation results will be ranked on the Leaderboard in descending order of QPS.
   * **Leaderboard Operation:** Evaluation results will be published starting December 10, 2026, and updated periodically (results will become private after December 20).
@@ -98,7 +98,7 @@ excerpt:
 
 ※ For detailed competition evaluation rules and restrictions, please refer to <a href="https://aisystemchallenge.github.io/rules/">Rules</a>.
 
-* ##### 2. Stage 2 Presentation Evaluation
+* ##### Stage 2 Presentation Evaluation
   * ① Selection of Teams for Evaluation
     * Selection Criteria: Based on the Stage 1 evaluation results, the organizers will verify the validity of the results and compliance with competition rules, then select teams in descending order of QPS from among those that pass verification.
     * Teams Selected: Top eight teams
@@ -109,7 +109,7 @@ excerpt:
 
     ※ Details regarding the presentation schedule and submission materials will be provided separately to the selected teams.
 
-* ##### 3. Final Ranking
+* ##### Final Ranking
   * Final rankings will be determined by combining the scores from the Stage 1 Performance Evaluation (QPS) and the Stage 2 Presentation Evaluation (technical excellence, implementation completeness, etc.).
 <hr>
 
