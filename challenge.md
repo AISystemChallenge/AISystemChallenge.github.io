@@ -54,11 +54,10 @@ excerpt:
 <hr>
 
 ### 성능 평가 가이드
-  * 모든 참가팀은 <a href="https://aisystemchallenge.github.io/submission/">Submission</a>에서 참가 등록을 해야 합니다. (최초 1회)
-  * Private repository의 main branch에 push된 latest commit을 기준으로 <a href="https://aisystemchallenge.github.io/leaderboard/">Leaderboard</a>에 주기적으로 채점 결과가 반영됩니다.
-  * Leaderboard 제출은 1일 1회까지 한정됩니다. 1회를 초과하는 경우 채점이 진행되지 않으며 에러 발생도 채점 횟수에 포함됩니다. Main branch에 commit을 push 하면 자동으로 제출로 간주됩니다.
-  * Leaderboard의 제출 횟수는 0시(KST)를 기준으로 초기화됩니다.
-  * 최종 평가는 대회 종료 일시인 2027년 1월 2일(토) 23:59:59 이전의 제출 결과 중 가장 높은 기록을 기준으로 진행됩니다.
+  * 모든 참가팀은 <a href="https://flat-river-ab49.samsung-aisc.workers.dev/form/register">Submission</a>에서 참가 등록을 해야 합니다. (최초 1회)
+  * 성능 평가 제출은 팀당 1일 1회로 제한됩니다. 제출 횟수를 초과한 경우 성능 평가가 진행되지 않으며, 평가 과정에서 오류가 발생한 경우에도 제출 횟수에 포함됩니다.
+  * 성능 평가 제출 횟수는 매일 00:00(KST)을 기준으로 초기화됩니다.
+  * 1차 성능 평가 제출 마감은 2027년 1월 2일(토) 23:59:59이며, 마감 시각까지 제출된 결과 중 가장 높은 유효 QPS를 평가에 반영합니다.
 <hr>
 
 ### Registration
@@ -109,8 +108,8 @@ excerpt:
 <hr>
 
 ### Evaluation Submission Guidelines
-  * All participating teams must register through the <a href="https://aisystemchallenge.github.io/submission/">Submission</a> page. (Registration is required only once.)
-  * Leaderboard results are periodically updated based on the latest commit pushed to the main branch of the private repository. Results are available on the <a href="https://aisystemchallenge.github.io/leaderboard/">Leaderboard</a>.
-  * Leaderboard submissions are limited to once per day. Submissions exceeding this limit will not be evaluated, and errors also count toward the submission limit. Pushing a commit to the main branch is automatically considered a submission.
-  * The Leaderboard submission count resets daily at 00:00 KST.
-  * The final evaluation will be based on the best result among submissions made before the competition ends at 23:59:59 KST on January 2, 2027 (Sat).
+  * All participating teams must register through <a href="https://flat-river-ab49.samsung-aisc.workers.dev/form/register">Submission</a>. (Registration is required only once.)
+  * Performance evaluation submissions are limited to once per day per team. Submissions exceeding this limit will not be evaluated, and errors occurring during evaluation also count toward the submission limit.
+  * The performance evaluation submission count resets daily at 00:00 KST.
+  * The Stage 1 performance evaluation submission deadline is January 2, 2027 (Sat), at 23:59:59 KST. The highest valid QPS among results submitted by the deadline will be used for evaluation.
+<hr>
