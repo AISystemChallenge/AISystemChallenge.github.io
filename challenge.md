@@ -59,6 +59,16 @@ excerpt:
   * <a href="https://flat-river-ab49.samsung-aisc.workers.dev/form/register">Go to the Submission Page</a>
 <hr>
 
+### Eligibility
+* ##### Undergraduate and graduate students currently enrolled at universities in South Korea as of December 1, 2026 (aged 14 or older)
+  ※ To be eligible for an award, participants must meet the following requirements (as of Dec. 1, 2026).
+  * Must be currently enrolled; students on graduation deferment are not eligible to participate.
+  * Those currently employed by an industry or research institute are not eligible for awards (including those on academic training and student researchers affiliated with industry or government-funded research institutes).
+  * Finalist teams must submit proof of enrollment or alternative certification documents.
+* ##### Individual participation or teams of up to three members are allowed.
+  ※ Individuals/teams may submit only one entry (the same person cannot participate individually or as a member of multiple teams).
+<hr>
+
 ### Competition Evaluation
 * The competition aims to maximize inference throughput (QPS) in the benchmark environment designated by the organizers, based on the AI Serving Framework source code submitted by each team.
 * Only results that meet both the SLO requirements set by the organizers and an accuracy level of at least 95% relative to the Baseline will be considered valid. The top eight teams will be selected in descending order of QPS.
@@ -81,17 +91,6 @@ excerpt:
   * Offline Presentations and Final Ranking
     * The top eight teams will give offline presentations on their optimization techniques and implementation details.
     * Final rankings will be determined through a qualitative evaluation of technical excellence and implementation quality based on the presentations.
-<hr>
-
-### Eligibility
-* ##### Undergraduate and graduate students currently enrolled at universities in South Korea as of December 1, 2026 (aged 14 or older)
-  ※ To be eligible for an award, participants must meet the following requirements (as of Dec. 1, 2026).
-  * Must be currently enrolled; students on graduation deferment are not eligible to participate.
-  * Those currently employed by an industry or research institute are not eligible for awards (including those on academic training and student researchers affiliated with industry-government-funded research institutes).
-  * Finalist teams must submit proof of enrollment or alternative certification documents.
-* ##### Individual participation or teams of up to three members are allowed.
-  ※ Individuals/teams may submit only one entry (the same person cannot participate individually or as a member of multiple teams).
-
 <hr>
 
 ### Evaluation Submission Guidelines
