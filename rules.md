@@ -114,10 +114,10 @@ excerpt:
 ##### 8. 평가 시스템 우회 및 부정행위 금지
 평가 프로그램 또는 성능 측정 결과를 무단으로 변경하거나, 실제 추론을 대체하는 등 평가 결과를 부당하게 왜곡하는 행위를 금지합니다. <br>
 **※ 특히 다음 행위는 허용되지 않습니다.** <br>
-o&ensp; 평가 입력에 대한 출력값을 사전에 준비하거나 하드코딩하여 실제 추론을 대체하는 행위 <br>
-o&ensp; 평가 시간, GPU 메모리 사용량 등 성능 측정값을 조작하는 행위 <br>
-o&ensp; 평가 프로그램 또는 측정 로직을 무단으로 변경하거나 우회하는 행위 <br>
-o&ensp; 허용되지 않은 외부 GPU, API 등 연산 자원을 사용하는 행위 <br>
+o 평가 입력에 대한 출력값을 사전에 준비하거나 하드코딩하여 실제 추론을 대체하는 행위 <br>
+o 평가 시간, GPU 메모리 사용량 등 성능 측정값을 조작하는 행위 <br>
+o 평가 프로그램 또는 측정 로직을 무단으로 변경하거나 우회하는 행위 <br>
+o 허용되지 않은 외부 GPU, API 등 연산 자원을 사용하는 행위 <br>
 
 ##### 9. 부정행위 및 실격
 상기 규칙을 위반하거나, 명시된 규칙 외에도 평가 결과 조작, 부정한 이익 취득 등 대회의 공정성과 신뢰성을 훼손하는 행위가 확인된 경우 실격 처리될 수 있습니다.
@@ -238,10 +238,10 @@ Individuals representing the organizer who are directly involved in competition 
 ##### 8. Prohibition of Evaluation System Circumvention and Misconduct
 Unauthorized modification of evaluation programs or performance measurements, substitution of actual inference, or any other actions that improperly distort evaluation results are prohibited. <br>
 **※ In particular, the following actions are not permitted.** <br>
-&ensp; o &ensp; Precomputing or hardcoding outputs for evaluation inputs to replace actual inference <br>
-o&ensp; Manipulating performance measurements, including evaluation time and GPU memory usage <br>
-o&ensp; Unauthorized modification or circumvention of evaluation programs or measurement logic <br>
-o&ensp; Using unauthorized computational resources, including external GPUs or APIs
+- Precomputing or hardcoding outputs for evaluation inputs to replace actual inference <br>
+o Manipulating performance measurements, including evaluation time and GPU memory usage <br>
+o Unauthorized modification or circumvention of evaluation programs or measurement logic <br>
+o Using unauthorized computational resources, including external GPUs or APIs
 
 ##### 9. Misconduct and Disqualification
 Participants may be disqualified for violating the above rules or engaging in any other conduct that undermines the fairness and integrity of the competition, including manipulation of evaluation results or obtaining unfair advantages, even if such conduct is not explicitly covered by the stated rules.
