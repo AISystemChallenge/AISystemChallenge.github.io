@@ -23,7 +23,7 @@ excerpt:
       * TTFT p95 및 TPOT p95가 각각 설정된 SLO 임계값 이하인 경우 SLO 기준 충족
       * 두 지표 중 하나라도 SLO 임계값을 초과하는 경우 SLO 미충족으로 판단
     * 처리량 (QPS) 기반 순위 산정
-      * <u>정확도 (Accuracy) 및 응답 지연시간(SLO) 기준을 모두 충족한 참가팀을 대상</u>으로 최종 순위 산정
+      * 정확도 (Accuracy) 및 응답 지연시간(SLO) 기준을 모두 충족한 참가팀을 대상으로 최종 순위 산정
       * QPS가 높은 순서대로 순위 부여
     * 순위 인정 조건 (모두 충족)
       * 오류 0건: HTTP 오류, 연결 끊김, Timeout, OOM(Out of Memory) 등 모든 오류가 발생하지 않아야 함.
@@ -38,7 +38,7 @@ excerpt:
 참가팀은 서빙 서버를 Docker 이미지로 제출하고, 사무국 평가 서버가 아래 격리 조건에서 실행합니다. 서빙 프레임워크는 자유입니다 (vLLM, SGLang, llama.cpp, 직접 구현 등).
   * ##### 하드웨어 / 격리
     * GPU 1장: NVIDIA A100 40GB (PCI-E)
-    * 모델: Qwen3-8B (BF16). /model 에 읽기 전용으로 마운트 (모델은 도커 내 포함 금지. 평가 시스템에서 마운트)
+    * 모델: Qwen3.5-9B (BF16). /model 에 읽기 전용으로 마운트 (모델은 도커 내 포함 금지. 평가 시스템에서 마운트)
     * **GPU 메모리 사용 상한: 24GiB (모델 weight 포함)**
     * CPU 8코어 고정 (cpuset), Host 메모리 128 GiB, shm 16 GiB
     * 테스트 환경 내 인터넷 차단, 평가 클라이언트 접속만 허용, 컨테이너 권한 제한 (--cap-drop ALL)
@@ -162,7 +162,7 @@ Final rankings are determined based on throughput (QPS) among participating team
 Participating teams submit their serving servers as Docker images, which are executed by the organizing committee's evaluation server under the following isolated conditions. Teams may freely choose their serving framework (vLLM, SGLang, llama.cpp, custom implementations, etc.).
   * ##### Hardware / Isolation
     * One GPU: NVIDIA A100 40GB (PCI-E)
-    * Model: Qwen3-8B (BF16), mounted read-only at /model (the model must not be included in the Docker image. It will be mounted by the evaluation system)
+    * Model: Qwen3.5-9B (BF16), mounted read-only at /model (the model must not be included in the Docker image. It will be mounted by the evaluation system)
     * **GPU memory usage limit: 24GiB (including model weights)**
     * 8 dedicated CPU cores (cpuset), 128 GiB host memory, 16 GiB shm
     * Internet access disabled within the test environment, only evaluation-client connections permitted, restricted container privileges (--cap-drop ALL)
