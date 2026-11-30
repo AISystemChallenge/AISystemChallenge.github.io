@@ -8,7 +8,7 @@ excerpt:
 
 ### 평가 기준
 사무국 평가 클라이언트가 사전 정의된 시나리오에 따라 참가팀 서버에 요청을 전송하고, **처리량(QPS), 응답 지연시간(SLO), 정확도(Accuracy)** 를 측정합니다.<br>
-최종 순위는 정확도와 응답 지연시간에 대한 최소 품질 기준을 모두 충족한 참가팀을 대상으로, 처리량(QPS) 을 기준으로 최종 순위를 결정합니다.
+최종 순위는 정확도와 응답 지연시간에 대한 최소 품질 기준을 모두 충족한 참가팀을 대상으로, 처리량(QPS)을 기준으로 결정합니다.
   * ##### 최종 순위 산정 기준
     * **핵심 평가 원칙:** 정확도와 응답 지연시간에 대한 최소 품질 기준을 보장하면서, 해당 조건을 충족하는 시스템 중 비공개 LLM serving 시나리오에서 가장 높은 처리량(QPS)을 달성한 참가팀을 우선 평가함.
     * 정확도 (Accuracy)
@@ -132,7 +132,7 @@ excerpt:
 
 ### Evaluation Criteria
 The organizing committee's evaluation client sends requests to participating teams' servers according to predefined scenarios and measures **throughput (QPS), response latency (SLO), and accuracy**.<br>
-Final rankings are determined by the measured throughput (QPS) among participating teams that meet the minimum quality requirements for accuracy and response latency.
+Final rankings are determined based on throughput (QPS) among participating teams that meet both the minimum accuracy and response latency requirements.
   * ##### Final Ranking Criteria
     * **Core Evaluation Principle:** Priority is given to participating teams that achieve the highest throughput (QPS) in undisclosed LLM serving scenarios while satisfying the minimum quality requirements for accuracy and response latency.
     * Accuracy
@@ -147,13 +147,15 @@ Final rankings are determined by the measured throughput (QPS) among participati
       * The SLO requirement is satisfied when both TTFT p95 and TPOT p95 are at or below their respective SLO thresholds.
       * If either metric exceeds its SLO threshold, the SLO requirement is not satisfied.
     * Throughput (QPS) Based Ranking
-      * Final rankings are determined among participating <u>teams that satisfy both the Accuracy and SLO requirements</u>.
+      * Final rankings are determined among participating <u>teams that meet both the Accuracy and response latency (SLO) requirements</u>.
       * Teams are ranked in descending order of QPS.
     * Ranking Eligibility Requirements (all must be satisfied)
       * Zero errors: No errors of any kind, including HTTP errors, connection failures, timeouts, or OOM (Out of Memory), are permitted.
       * Accuracy requirement: Accuracy Score ≥ 95%.
       * SLO requirement: Both TTFT p95 and TPOT p95 must be at or below their respective predefined thresholds.
-  * All timing measurements are based on client-side wall-clock time, and output token counts are calculated using the client-side tokenizer (server-reported usage values are not used).
+  * Measurement Principles
+    * All time-related metrics are calculated based on wall-clock time measured by the organizing committee's evaluation client.
+    * Output token counts are calculated by applying the tokenizer of the model designated by the organizing committee in the evaluation client. Usage values returned by participating teams' servers are not used for evaluation.
 <hr>
 
 ### Evaluation Environment
