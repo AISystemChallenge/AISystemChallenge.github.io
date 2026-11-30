@@ -194,7 +194,8 @@ excerpt:
 
     <script>
         const RANK_CSV = '/rank/rank2026.csv';
-        const OPEN_TIME = new Date('2026-11-21T00:00:00+09:00');
+        // 오픈 시간 설정 (2026년 12월 10일 10:00:00 KST)
+        const OPEN_TIME = new Date('2026-12-10T10:00:00+09:00');
         let countdownInterval;
         let refreshInterval;
 
