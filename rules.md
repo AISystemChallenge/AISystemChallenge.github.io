@@ -19,8 +19,9 @@ excerpt:
       * Accuracy Score가 95% 이상인 경우 정확도 기준 충족
     * 서비스 수준 목표 (SLO)
       * 응답 지연시간은 TTFT(Time To First Token)와 TPOT(Time Per Output Token)를 기준으로 평가
-      * TTFT p95 및 TPOT p95가 각각 사전에 정의된 임계값 이하인 경우 SLO 기준 충족
-      * 구체적인 임계값은 추후 확정 예정
+      * TTFT p95 및 TPOT p95의 SLO 임계값은 오프라인 단독 실행(Single Run) 환경에서 다른 워크로드의 간섭 없이 측정한 각 지표의 p95 값의 5배로 설정
+      * TTFT p95 및 TPOT p95가 각각 설정된 SLO 임계값 이하인 경우 SLO 기준 충족
+      * 두 지표 중 하나라도 SLO 임계값을 초과하는 경우 SLO 미충족으로 판단
     * 처리량 (QPS) 기반 Ranking
       * <u>Accuracy 및 SLO 기준을 모두 충족한 참가팀을 대상</u>으로 최종 순위 산정
       * QPS가 높은 순서대로 순위 부여
