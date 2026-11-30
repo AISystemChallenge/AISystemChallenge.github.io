@@ -118,8 +118,8 @@ navigation_header:
   url: /
 - title: Challenge
   url: /challenge/
-- title: Submission-Guide
-  url: /submission/
+#- title: Submission-Guide
+#  url: /submission/
 - title: Rules
   url: /rules/
 - title: Timeline
