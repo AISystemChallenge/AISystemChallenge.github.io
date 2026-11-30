@@ -238,7 +238,7 @@ Individuals representing the organizer who are directly involved in competition 
 ##### 8. Prohibition of Evaluation System Circumvention and Misconduct
 Unauthorized modification of evaluation programs or performance measurements, substitution of actual inference, or any other actions that improperly distort evaluation results are prohibited. <br>
 **※ In particular, the following actions are not permitted.** <br>
-o&ensp; Precomputing or hardcoding outputs for evaluation inputs to replace actual inference <br>
+&ensp; o &ensp; Precomputing or hardcoding outputs for evaluation inputs to replace actual inference <br>
 o&ensp; Manipulating performance measurements, including evaluation time and GPU memory usage <br>
 o&ensp; Unauthorized modification or circumvention of evaluation programs or measurement logic <br>
 o&ensp; Using unauthorized computational resources, including external GPUs or APIs
