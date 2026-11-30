@@ -141,8 +141,9 @@ Final rankings are determined by the measured throughput (QPS) among participati
       * The accuracy requirement is satisfied when the Accuracy Score is at least 95%.
     * Service Level Objectives (SLO)
       * Response latency is evaluated using TTFT (Time to First Token) and TPOT (Time per Output Token).
-      * The SLO requirement is satisfied when both TTFT p95 and TPOT p95 are at or below their respective predefined thresholds.
-      * Specific threshold values will be determined later.
+      * The SLO thresholds for TTFT p95 and TPOT p95 are set to five times the respective p95 values measured in an offline Single Run environment without interference from other workloads.
+      * The SLO requirement is satisfied when both TTFT p95 and TPOT p95 are at or below their respective SLO thresholds.
+      * If either metric exceeds its SLO threshold, the SLO requirement is not satisfied.
     * Throughput (QPS) Based Ranking
       * Final rankings are determined among participating <u>teams that satisfy both the Accuracy and SLO requirements</u>.
       * Teams are ranked in descending order of QPS.
