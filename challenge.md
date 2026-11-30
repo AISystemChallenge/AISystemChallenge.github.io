@@ -14,14 +14,14 @@ excerpt:
 
 ### 참가 자격
 * ##### 1. 참가 대상
-  '26년 12월 1일 기준 국내 대학에 재학 중인 대학생 및 대학원생(만 14세 이상)
+  '26년 12월 1일 기준 국내 대학에 재학 중인 대학생 및 대학원생(만 14세 이상) <br>
   ※ 참가자는 아래 조건을 모두 충족해야 합니다. ('26년 12월 1일 기준)
   1. 국내 대학에 재학 중인 학생으로, 졸업유예 상태가 아니어야 합니다.
-  2. 산업체, 연구소 등에 재직 중이지 않아야 합니다. (학술연수 중인 사람 및 산업체·정부출연연구소 소속 학생연구원 포함)
+  2. 산업체, 연구소 등에 재직 중이지 않아야 합니다. (학술연수 중인 사람 및 산업체·정부출연연구소 소속 학생연구원 포함) <br>
   ※ 최종 수상 후보 팀은 참가 자격 확인을 위해 재학증명서 또는 대체 증빙서류를 제출해야 합니다.
 
 * ##### 2. 참가 형태
-  개인 또는 팀으로 참가할 수 있으며, 팀은 최대 3명까지 구성할 수 있습니다.
+  개인 또는 팀으로 참가할 수 있으며, 팀은 최대 3명까지 구성할 수 있습니다. <br>
   ※ 개인 또는 팀당 1개의 결과물만 제출할 수 있으며, 동일인이 개인 또는 복수 팀에 중복하여 참가할 수 없습니다.
 <hr>
 
@@ -68,14 +68,14 @@ excerpt:
 
 ### Eligibility
 * ##### 1. Eligible Participants
-  Undergraduate and graduate students currently enrolled at universities in South Korea as of December 1, 2026 (aged 14 or older).
+  Undergraduate and graduate students currently enrolled at universities in South Korea as of December 1, 2026 (aged 14 or older). <br>
   ※ Participants must meet all the following requirements (as of December 1, 2026):
   1. They must be enrolled at a university in South Korea and must not be deferring graduation.
-  2. They must not be employed by a company or research institute (including individuals undergoing academic training and student researchers affiliated with companies or government-funded research institutes).
+  2. They must not be employed by a company or research institute (including individuals undergoing academic training and student researchers affiliated with companies or government-funded research institutes). <br>
   ※ Teams shortlisted for awards must submit proof of enrollment or equivalent supporting documentation to verify their eligibility.
 
 * ##### 2. Participation Format
-  Participants may enter individually or in teams of up to three members.
+  Participants may enter individually or in teams of up to three members. <br>
   ※ Each individual or team may submit only one entry. No person may participate both individually and as a team member or as a member of multiple teams.
 <hr>
 
