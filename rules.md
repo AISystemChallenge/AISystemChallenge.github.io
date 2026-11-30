@@ -156,10 +156,10 @@ Final rankings are determined by the measured throughput (QPS) among participati
 Participating teams submit their serving servers as Docker images, which are executed by the organizing committee's evaluation server under the following isolated conditions. Teams may freely choose their serving framework (vLLM, SGLang, llama.cpp, custom implementations, etc.).
   * ##### Hardware / Isolation
     * One GPU: NVIDIA A100 40GB (PCI-E)
+    * Model: Qwen3-8B (BF16), mounted read-only at /model (the model must not be included in the Docker image. It will be mounted by the evaluation system)
     * **GPU memory usage limit: 24GiB (including model weights)**
     * 8 dedicated CPU cores (cpuset), 128 GiB host memory, 16 GiB shm
     * Internet access disabled within the test environment, only evaluation-client connections permitted, restricted container privileges (--cap-drop ALL)
-    * Model: Qwen3-8B (BF16), mounted read-only at /model (the model must not be included in the Docker image. It will be mounted by the evaluation system)
     * 15-minute startup limit: both a successful /v1/models response and successful one-token generation are required for readiness
 
   * ##### Interface Requirements
