@@ -32,7 +32,7 @@ excerpt:
   * 기록 반영: 동일한 팀이 소스코드를 여러 차례 제출한 경우, 유효한 평가 결과 중 가장 높은 QPS를 해당 팀의 기록으로 반영
   * 제출 제한: 팀당 1일 최대 1회 소스코드 제출 가능
 
-※ 대회 평가규칙 및 제약사항에 대한 자세한 내용은 <a href="https://aisystemchallenge.github.io/Rules/">Rules</a>를 참고해 주시기 바랍니다.
+※ 대회 평가규칙 및 제약사항에 대한 자세한 내용은 <a href="https://aisystemchallenge.github.io/rules/">Rules</a>를 참고해 주시기 바랍니다.
 
 * **2. 2차 발표 평가**
   * ① 평가 대상 선정
@@ -83,7 +83,7 @@ excerpt:
   * Record Selection: If a team submits its source code multiple times, its highest QPS among valid evaluation results will be used as the team's record.
   * Submission Limit: Each team may submit its source code at most once per day.
 
-※ For detailed competition evaluation rules and restrictions, please refer to <a href="https://aisystemchallenge.github.io/Rules/">Rules</a>.
+※ For detailed competition evaluation rules and restrictions, please refer to <a href="https://aisystemchallenge.github.io/rules/">Rules</a>.
 
 * **2. Stage 2 Presentation Evaluation**
   * ① Selection of Teams for Evaluation
