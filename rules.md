@@ -27,8 +27,8 @@ excerpt:
       * QPS가 높은 순서대로 순위를 부여
     * 순위 인정 조건 (모두 충족)
       * 오류 0건: HTTP 오류, 연결 끊김, Timeout, OOM(Out of Memory) 등 모든 오류가 발생하지 않아야 함.
-      * 정확도 기준 충족: Accuracy Score ≥ 95%
-      * SLO 기준 충족: TTFT p95 및 TPOT p95가 각각 설정된 임계값 이하
+      * 정확도 기준 충족: Accuracy ≥ 95%
+      * SLO 기준 충족: TTFT 및 TPOT가 각각 설정된 임계값 이하
   * 측정 원칙
     * 모든 시간 관련 지표는 사무국 평가 클라이언트에서 측정한 Wall-clock 시간을 기준으로 산정합니다.
     * 출력 토큰 수는 사무국이 지정한 모델의 토크나이저를 평가 클라이언트에서 동일하게 적용하여 산정하며, 참가팀 서버가 반환하는 Usage 값은 평가에 사용하지 않습니다.
@@ -151,8 +151,8 @@ Final rankings are determined based on throughput (QPS) among participating team
       * Teams are ranked in descending order of QPS.
     * Ranking Eligibility Requirements (all must be satisfied)
       * Zero errors: No errors of any kind, including HTTP errors, connection failures, timeouts, or OOM (Out of Memory), are permitted.
-      * Accuracy requirement: Accuracy Score ≥ 95%.
-      * SLO requirement: Both TTFT p95 and TPOT p95 must be at or below their respective predefined thresholds.
+      * Accuracy requirement: Accuracy ≥ 95%.
+      * SLO requirement: Both TTFT and TPOT must be at or below their respective predefined thresholds.
   * Measurement Principles
     * All time-related metrics are calculated based on wall-clock time measured by the organizing committee's evaluation client.
     * Output token counts are calculated by applying the tokenizer of the model designated by the organizing committee in the evaluation client. Usage values returned by participating teams' servers are not used for evaluation.
