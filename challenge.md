@@ -9,8 +9,8 @@ excerpt:
 ### 참가 등록
 * ##### Samsung AI System Challenge에 참가하시려면, Submission을 클릭하여 참가 신청서를 작성해주시기 바랍니다.
   * <a href="https://flat-river-ab49.samsung-aisc.workers.dev/form/register">Submission</a>
-  * <a href="https://github.com/AISystemChallenge/submission-guide">Submission-Guide (안내 GitHub로 이동)</a> <br>
-<div style="margin-top: 10px;">※ 참가 접수는 운영 상황에 따라 조기 마감될 수 있습니다.</div>
+  * <a href="https://github.com/AISystemChallenge/submission-guide">Submission-Guide (안내 GitHub로 이동)</a>
+  <div style="margin-top: 0px;">※ 참가 접수는 운영 상황에 따라 조기 마감될 수 있습니다.</div>
 <hr>
 
 ### 참가 자격
@@ -18,9 +18,9 @@ excerpt:
   '26년 12월 1일 기준 국내 대학에 재학 중인 대학생 및 대학원생(만 14세 이상) <br>
   ※ 참가자는 아래 조건을 모두 충족해야 합니다. ('26년 12월 1일 기준)
   1. 국내 대학에 재학 중인 학생으로, 졸업유예 상태가 아니어야 합니다.
-  2. 산업체, 연구소 등에 재직 중이지 않아야 합니다. (학술연수 중인 사람 및 산업체·정부출연연구소 소속 학생연구원 포함) <br>
-  ※ 최종 수상 후보 팀은 참가 자격 확인을 위해 재학증명서 또는 대체 증빙서류를 제출해야 합니다.
-
+  2. 산업체, 연구소 등에 재직 중이지 않아야 합니다. (학술연수 중인 사람 및 산업체·정부출연연구소 소속 학생연구원 포함)
+  <div style="margin-top: 0px;">※ 최종 수상 후보 팀은 참가 자격 확인을 위해 재학증명서 또는 대체 증빙서류를 제출해야 합니다.</div>
+  
 * ##### 2. 참가 형태
   개인 또는 팀으로 참가할 수 있으며, 팀은 최대 3명까지 구성할 수 있습니다. <br>
   ※ 개인 또는 팀당 1개의 결과물만 제출할 수 있으며, 동일인이 개인 또는 복수 팀에 중복하여 참가할 수 없습니다.
@@ -63,8 +63,8 @@ excerpt:
 ### Registration
 * ##### To participate in the Samsung AI System Challenge, please click Submission and complete the registration form.
   * <a href="https://flat-river-ab49.samsung-aisc.workers.dev/form/register">Submission</a>
-  * <a href="https://github.com/AISystemChallenge/submission-guide">Go to the Submission Guide (GitHub)</a> <br>
-  ※ Registration may close early depending on operational circumstances.
+  * <a href="https://github.com/AISystemChallenge/submission-guide">Go to the Submission Guide (GitHub)</a> 
+  <div style="margin-top: 0px;">※ Registration may close early depending on operational circumstances.</div>
 <hr>
 
 ### Eligibility
@@ -72,9 +72,9 @@ excerpt:
   Undergraduate and graduate students currently enrolled at universities in South Korea as of December 1, 2026 (aged 14 or older). <br>
   ※ Participants must meet all the following requirements (as of December 1, 2026):
   1. They must be enrolled at a university in South Korea and must not be deferring graduation.
-  2. They must not be employed by a company or research institute (including individuals undergoing academic training and student researchers affiliated with companies or government-funded research institutes). <br>
-  ※ Teams shortlisted for awards must submit proof of enrollment or equivalent supporting documentation to verify their eligibility.
-
+  2. They must not be employed by a company or research institute (including individuals undergoing academic training and student researchers affiliated with companies or government-funded research institutes). 
+  <div style="margin-top: 0px;">※ Teams shortlisted for awards must submit proof of enrollment or equivalent supporting documentation to verify their eligibility.</div>
+  
 * ##### 2. Participation Format
   Participants may enter individually or in teams of up to three members. <br>
   ※ Each individual or team may submit only one entry. No person may participate both individually and as a team member or as a member of multiple teams.
