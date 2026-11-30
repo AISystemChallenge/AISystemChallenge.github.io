@@ -42,10 +42,10 @@ excerpt:
 ※ 대회 평가규칙 및 제약사항에 대한 자세한 내용은 <a href="https://aisystemchallenge.github.io/rules/">Rules</a>를 참고해 주시기 바랍니다.
 
 * ##### 2차 발표 평가
-  * ① 평가 대상 선정
+  * 평가 대상 선정
     * 선정 기준: 1차 평가 결과를 바탕으로 사무국에서 평가 결과의 유효성 및 대회 규칙 준수 여부를 검증하고, 이상이 없는 팀 중 QPS가 높은 순서대로 선정
     * 선정 대상: 상위 8개 팀
-  * ② 오프라인 발표
+  * 오프라인 발표
     * 일자: 2027년 1월 17일(일)
     * 장소: 컴퓨터시스템 소사이어티 동계학술대회 (평창 모나용평)
     * 제출물: 최적화 기법 및 구현 내용, 성능 개선 결과 등을 포함한 발표 자료 (양식 자율)
@@ -99,10 +99,10 @@ excerpt:
 ※ For detailed competition evaluation rules and restrictions, please refer to <a href="https://aisystemchallenge.github.io/rules/">Rules</a>.
 
 * ##### Stage 2 Presentation Evaluation
-  * ① Selection of Teams for Evaluation
+  * Selection of Teams for Evaluation
     * Selection Criteria: Based on the Stage 1 evaluation results, the organizers will verify the validity of the results and compliance with competition rules, then select teams in descending order of QPS from among those that pass verification.
     * Teams Selected: Top eight teams
-  * ② Offline Presentations
+  * Offline Presentations
     * Date: January 17, 2027 (Sun)
     * Location: Winter Conference of the Computer Systems Society (Mona Yongpyong, Pyeongchang)
     * Submission Materials: Presentation materials covering optimization techniques, implementation details, performance improvements, etc. (no prescribed format)
