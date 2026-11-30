@@ -12,19 +12,19 @@ excerpt:
   * ##### 최종 순위 산정 기준
     * **핵심 평가 원칙:** 정확도와 응답 지연시간에 대한 최소 품질 기준을 보장하면서, 해당 조건을 충족하는 시스템 중 비공개 LLM serving 시나리오에서 가장 높은 처리량(QPS)을 달성한 참가팀을 우선 평가함.
     * 정확도 (Accuracy)
-      * 각 Query의 정답 여부를 Pass / Fail로 판정
-        * 객관식: 정답 일치 여부에 따라 Pass / Fail 판정
-        * 서술형: F1 score 기준으로 사무국에서 설정한 임계값 이상인 경우 Pass 판정
-      * 전체 Query 중 Pass로 판정된 비율을 Accuracy Score로 산정
-      * Accuracy Score가 95% 이상인 경우 정확도 기준 충족
+      * 각 요청에 대한 출력의 ROUGE-L F1 Score를 기준으로 정확도를 평가
+      * NVIDIA A100에서 Qwen 3.5 9B (Model: BF16, KV Cache: BF16) 환경으로 측정한 값을 Baseline으로 정의
+      * 다음 두 조건을 모두 충족하는 경우 정확도 기준을 만족한 것으로 판정
+        * 평균 정확도: 평균 ROUGE-L F1 Score가 해당 워크로드의 실측 Baseline 대비 95% 이상
+        * 개별 요청 정확도: 각 요청의 ROUGE-L F1 Score가 해당 Query의 실측 Baseline 대비 60% 이상
     * 서비스 수준 목표 (SLO)
       * 응답 지연시간은 TTFT(Time To First Token)와 TPOT(Time Per Output Token)를 기준으로 평가
-      * TTFT p95 및 TPOT p95의 SLO 임계값은 오프라인 단독 실행(Single Run) 환경에서 다른 워크로드의 간섭 없이 측정한 각 지표의 p95 값의 5배로 설정
-      * TTFT p95 및 TPOT p95가 각각 설정된 SLO 임계값 이하인 경우 SLO 기준 충족
+      * TTFT 및 TPOT의 SLO 임계값은 오프라인 단독 실행(Single Run) 환경에서 다른 워크로드의 간섭 없이 측정한 각 지표의 10배로 설정
+      * TTFT 및 TPOT가 각각 설정된 SLO 임계값 이하인 경우 SLO 기준 충족
       * 두 지표 중 하나라도 SLO 임계값을 초과하는 경우 SLO 미충족으로 판단
     * 처리량 (QPS) 기반 순위 산정
       * 정확도 (Accuracy) 및 응답 지연시간(SLO) 기준을 모두 충족한 참가팀을 대상으로 최종 순위 산정
-      * QPS가 높은 순서대로 순위 부여
+      * QPS가 높은 순서대로 순위를 부여
     * 순위 인정 조건 (모두 충족)
       * 오류 0건: HTTP 오류, 연결 끊김, Timeout, OOM(Out of Memory) 등 모든 오류가 발생하지 않아야 함.
       * 정확도 기준 충족: Accuracy Score ≥ 95%
@@ -136,18 +136,18 @@ Final rankings are determined based on throughput (QPS) among participating team
   * ##### Final Ranking Criteria
     * **Core Evaluation Principle:** Priority is given to participating teams that achieve the highest throughput (QPS) in undisclosed LLM serving scenarios while satisfying the minimum quality requirements for accuracy and response latency.
     * Accuracy
-      * Each query is evaluated as Pass or Fail based on the correctness of its response.
-        * Multiple-choice questions: Pass or Fail is determined by whether the response matches the correct answer.
-        * Open-ended questions: A response is considered Pass if its F1 score meets or exceeds the threshold defined by the organizing committee.
-      * The Accuracy Score is calculated as the percentage of all queries evaluated as Pass.
-      * The accuracy requirement is satisfied when the Accuracy Score is at least 95%.
+      * Accuracy is evaluated based on the ROUGE-L F1 Score of the output for each request.
+      * The Baseline is defined as the values measured on an NVIDIA A100 using Qwen 3.5 9B (Model: BF16, KV Cache: BF16).
+      * The accuracy requirement is satisfied only when both of the following conditions are met:
+        * Average Accuracy: The average ROUGE-L F1 Score is at least 95% of the measured Baseline for the corresponding workload.
+        * Per-Request Accuracy: The ROUGE-L F1 Score of each request is at least 60% of the measured Baseline for the corresponding query.
     * Service Level Objectives (SLO)
       * Response latency is evaluated using TTFT (Time to First Token) and TPOT (Time per Output Token).
-      * The SLO thresholds for TTFT p95 and TPOT p95 are set to five times the respective p95 values measured in an offline Single Run environment without interference from other workloads.
-      * The SLO requirement is satisfied when both TTFT p95 and TPOT p95 are at or below their respective SLO thresholds.
+      * The SLO thresholds for TTFT and TPOT are set to ten times the respective values measured in an offline Single Run environment without interference from other workloads.
+      * The SLO requirement is satisfied when both TTFT and TPOT are at or below their respective SLO thresholds.
       * If either metric exceeds its SLO threshold, the SLO requirement is not satisfied.
     * Throughput (QPS) Based Ranking
-      * Final rankings are determined among participating <u>teams that meet both the Accuracy and response latency (SLO) requirements</u>.
+      * Final rankings are determined among participating teams that meet both the Accuracy and response latency (SLO) requirements.
       * Teams are ranked in descending order of QPS.
     * Ranking Eligibility Requirements (all must be satisfied)
       * Zero errors: No errors of any kind, including HTTP errors, connection failures, timeouts, or OOM (Out of Memory), are permitted.
