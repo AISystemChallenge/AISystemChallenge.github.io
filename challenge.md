@@ -116,7 +116,7 @@ excerpt:
 
 ### Evaluation Submission Guidelines
   * All participating teams must register through <a href="https://flat-river-ab49.samsung-aisc.workers.dev/form/register">Submission</a>. (Registration is required only once.)
-  * Performance evaluation submissions are limited to once per day per team. 
+  * Performance evaluation submissions are limited to once per day per team. <br>
     Submissions exceeding this limit will not be evaluated, and errors occurring during evaluation also count toward the submission limit.
   * The performance evaluation submission count resets daily at 00:00 KST.
   * The Stage 1 performance evaluation submission deadline is January 2, 2027 (Sat), at 23:59:59 KST. The highest valid QPS among results submitted by the deadline will be used for evaluation.
