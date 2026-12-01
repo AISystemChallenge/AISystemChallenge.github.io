@@ -7,7 +7,7 @@ excerpt:
 ---
 
 ### 참가 등록
-* ##### Samsung AI System Challenge에 참가하시려면, Submission을 클릭하여 참가 신청서를 작성해주시기 바랍니다.
+* ##### Samsung AI System Challenge에 참가하시려면, Submission을 클릭하여 참가 신청서를 작성해 주시기 바랍니다.
   * <a href="https://flat-river-ab49.samsung-aisc.workers.dev/form/register">Submission</a>
   * <a href="https://aisystemchallenge.github.io/submission/">Submission-Guide</a>
   
