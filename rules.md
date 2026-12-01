@@ -35,7 +35,14 @@ excerpt:
 <hr>
 
 ### 평가 환경
-참가팀은 서빙 서버를 Docker 이미지로 제출하고, 사무국 평가 서버가 아래 격리 조건에서 실행합니다. 서빙 프레임워크는 자유입니다 (vLLM, SGLang, llama.cpp, 직접 구현 등).
+참가팀은 서빙 서버를 Docker 이미지로 제출하고, 사무국 평가 서버가 아래 격리 조건에서 실행합니다. 서빙 프레임워크는 자유입니다 (vLLM, SGLang, 직접 구현 등).
+
+Base Docker 이미지로 아래 3개 중 하나를 활용하는 것을 추천합니다.
+
+* `lmsysorg/sglang:v0.5.23-cu130@sha256:f832b5c39559c9caa900b22ad37c76fcce66470676855c42052102c537812f1f`
+* `vllm/vllm-openai:v0.34.0@sha256:20fdb089454afbb324efa4110a2c025ff7b27cc1a086e07aa580b18df8ad1ce1`
+* `nvidia/cuda:13.0.3-cudnn-devel-ubuntu24.04@sha256:0230b7f243483cb15969fa3cc724a9459599604427052fc2a0d4291c7c0647dd`
+
   * ##### 하드웨어 / 격리
     * GPU 1장: NVIDIA A100 40GB (PCIe 4.0 x16)
       * GPU 메모리 사용 상한: 24GiB (모델 weight 포함하여 24GiB)
@@ -45,6 +52,7 @@ excerpt:
       * 시스템 메모리 1,024GiB
     * 테스트 환경 내 인터넷 차단, 평가 클라이언트 접속만 허용, 컨테이너 권한 제한 (--cap-drop ALL)
     * /v1/models 응답과 1토큰 생성이 모두 성공해야 준비 완료로 판정
+
   * ##### 인터페이스 규약
     * 0.0.0.0:${PORT}에 GET /v1/models, POST /v1/completions (SSE 스트리밍)
     * POST /v1/completions : stream=true (SSE) 필수
@@ -56,7 +64,7 @@ excerpt:
 <hr>
    
 ### 벤치마크
-평가 클라이언트와 예제 시나리오는 GitHub repository로 제공됩니다. <br>
+평가 클라이언트와 예제 시나리오는 <a href="http://github.com/cechallenge/2627">GitHub repository</a>로 제공됩니다.<br>
 **※ 본 평가는 비공개 시나리오를 사용하므로, 제공된 샘플 시나리오로 측정한 점수는 리더보드 점수와 다를 수 있습니다.**<br><br>
 제공되는 샘플 시나리오는 InfiniteBench의 특정 태스크 일부로 ~수십만 토큰 길이의 요청을 만들어 서버로 보냅니다.
 <hr>
@@ -148,7 +156,14 @@ Final rankings are determined based on throughput (QPS) among participating team
 <hr>
 
 ### Evaluation Environment
-Participating teams submit their serving servers as Docker images, which are executed by the organizing committee's evaluation server under the following isolated conditions. Teams may freely choose their serving framework (vLLM, SGLang, llama.cpp, custom implementations, etc.).
+Participating teams submit their serving servers as Docker images, which are executed by the organizing committee's evaluation server under the following isolated conditions. Teams may freely choose their serving framework (vLLM, SGLang, custom implementations, etc.).
+
+We recommend using one of the following three base Docker images:
+
+* `lmsysorg/sglang:v0.5.23-cu130@sha256:f832b5c39559c9caa900b22ad37c76fcce66470676855c42052102c537812f1f`
+* `vllm/vllm-openai:v0.34.0@sha256:20fdb089454afbb324efa4110a2c025ff7b27cc1a086e07aa580b18df8ad1ce1`
+* `nvidia/cuda:13.0.3-cudnn-devel-ubuntu24.04@sha256:0230b7f243483cb15969fa3cc724a9459599604427052fc2a0d4291c7c0647dd`
+
   * ##### Hardware / Isolation
     * One GPU: NVIDIA A100 40GB (PCIe 4.0 x16)
       * GPU memory usage limit: 24GiB (including model weights)
@@ -158,6 +173,7 @@ Participating teams submit their serving servers as Docker images, which are exe
       * System memory: 1,024GiB
     * Internet access disabled within the test environment, only evaluation-client connections permitted, restricted container privileges (--cap-drop ALL)
     * Readiness requires both a successful /v1/models response and successful one-token generation
+
   * ##### Interface Requirements
     * GET /v1/models and POST /v1/completions (SSE streaming) at 0.0.0.0:${PORT}
     * POST /v1/completions : stream=true (SSE) required
@@ -169,7 +185,7 @@ Participating teams submit their serving servers as Docker images, which are exe
 <hr>
    
 ### Benchmark
-The evaluation client and example scenarios are provided through a GitHub repository.<br>
+The evaluation client and example scenarios are provided through a <a href="http://github.com/cechallenge/2627">GitHub repository</a>.<br>
 **※ This evaluation uses private scenarios, so scores measured using the provided sample scenarios may differ from leaderboard scores.**<br><br>
 The provided sample scenarios use a subset of tasks from InfiniteBench to generate and send requests of up to hundreds of thousands of tokens to the server.
 <hr>
