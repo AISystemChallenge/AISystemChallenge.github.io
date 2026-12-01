@@ -11,7 +11,7 @@ excerpt:
     <table class="table table-sm" width="100%">
     <tr>
         <td colspan="1"> 1차 온라인 </td>
-        <td colspan="1"> 2026년 12월 1일 (화) 10:00 ~ 2027년 1월 2일 (토) 23:59:59 </td>
+        <td colspan="1"> 2026년 12월 1일 (화) 14:00 ~ 2027년 1월 2일 (토) 23:59:59 </td>
     </tr>
     <tr>
         <td colspan="1"> &emsp;1차 제출 마감 </td>
@@ -46,7 +46,7 @@ excerpt:
     <table class="table table-sm" width="100%">
     <tr>
         <td colspan="1"> Stage 1 (Online) </td>
-        <td colspan="1"> Dec. 1, 2026 (Tue) 10:00 ~ Jan. 2, 2027 (Sat) 23:59:59 </td>
+        <td colspan="1"> Dec. 1, 2026 (Tue) 14:00 ~ Jan. 2, 2027 (Sat) 23:59:59 </td>
     </tr>
     <tr>
         <td colspan="1"> &emsp;Stage 1 Submission Deadline </td>
