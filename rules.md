@@ -56,21 +56,9 @@ excerpt:
 <hr>
    
 ### 벤치마크
-평가 클라이언트(bench.py)와 예제 시나리오(scenarios/en_sum_sub.json)는 GitHub repository로 제공됩니다.<br>
+평가 클라이언트와 예제 시나리오는 GitHub repository로 제공됩니다. <br>
 **※ 본 평가는 비공개 시나리오를 사용하므로, 제공된 샘플 시나리오로 측정한 점수는 리더보드 점수와 다를 수 있습니다.**<br><br>
-제공되는 샘플 시나리오는 scenarios/en_sum_sub.json입니다. InfiniteBench En.Sum 데이터(ids로 고정)로 ~수십만 토큰 길이의 요청을 만들어 보냅니다.
-  * ##### 태스크
-    * en_sum
-      * 요약, 출력 ≤ 1,200 토큰
-      * ROUGE-Lsum F1이 임계값 이상이면 정답
-    * en_sum_next
-      * 인용 구절 뒤에 이어지는 문장을 보기 4개(A~D)에서 고르기, 출력 ≤ 16 토큰
-      * 보기 글자 일치로 채점
-    * en_sum_blank
-      * 인용 문장에서 ____로 가려진 고유명사 한 단어, 출력 ≤ 16 토큰
-      * 단어 일치로 채점
-  * ##### 부하 스케줄
-    * 요청 방식 (Open-loop): 이전 요청의 응답 완료 여부와 관계없이, 사전에 정의된 시각에 따라 독립적으로 요청을 전송하는 Open-loop 방식 적용.
+제공되는 샘플 시나리오는 InfiniteBench의 특정 태스크 일부로 ~수십만 토큰 길이의 요청을 만들어 서버로 보냅니다.
 <hr>
 
 ### 제한 사항
@@ -181,21 +169,9 @@ Participating teams submit their serving servers as Docker images, which are exe
 <hr>
    
 ### Benchmark
-The evaluation client (bench.py) and example scenario (scenarios/en_sum_sub.json) are provided through a GitHub repository.<br>
-**※ This evaluation uses private scenarios, so scores measured using the provided sample scenario may differ from leaderboard scores.**<br><br>
-The provided sample scenario is scenarios/en_sum_sub.json. It generates and sends requests with lengths of approximately up to hundreds of thousands of tokens using the InfiniteBench En.Sum dataset (fixed ids).
-  * ##### Tasks
-    * en_sum
-      * Summarization, output ≤ 1,200 tokens
-      * A response is considered correct if its ROUGE-Lsum F1 score meets or exceeds the threshold.
-    * en_sum_next
-      * Select the sentence following a quoted passage from four options (A–D), output ≤ 16 tokens
-      * Evaluated by matching the option letter.
-    * en_sum_blank
-      * A single-word proper noun masked with ____ in a quoted sentence, output ≤ 16 tokens
-      * Evaluated by word matching.
-  * ##### Load Schedule
-    * Request Method (Open-loop): Requests are sent independently at predefined times, regardless of whether previous requests have completed.
+The evaluation client and example scenarios are provided through a GitHub repository.<br>
+**※ This evaluation uses private scenarios, so scores measured using the provided sample scenarios may differ from leaderboard scores.**<br><br>
+The provided sample scenarios use a subset of tasks from InfiniteBench to generate and send requests of up to hundreds of thousands of tokens to the server.
 <hr>
 
 ### Restrictions
