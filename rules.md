@@ -37,13 +37,14 @@ excerpt:
 ### 평가 환경
 참가팀은 서빙 서버를 Docker 이미지로 제출하고, 사무국 평가 서버가 아래 격리 조건에서 실행합니다. 서빙 프레임워크는 자유입니다 (vLLM, SGLang, llama.cpp, 직접 구현 등).
   * ##### 하드웨어 / 격리
-    * GPU 1장: NVIDIA A100 40GB (PCI-E)
-    * 모델: Qwen3.5-9B (BF16). /model 에 읽기 전용으로 마운트 (모델은 도커 내 포함 금지. 평가 시스템에서 마운트)
-    * **GPU 메모리 사용 상한: 24GiB (모델 weight 포함)**
-    * CPU 8코어 고정 (cpuset), Host 메모리 128 GiB, shm 16 GiB
+    * GPU 1장: NVIDIA A100 40GB (PCIe 4.0 x16)
+      * GPU 메모리 사용 상한: 24GiB (모델 weight 포함하여 24GiB)
+      * LLM 모델: Qwen3.5-9B (BF16). /model 에 읽기 전용으로 마운트 (모델은 도커 내 포함 금지. 평가 시스템에서 마운트)
+    * CPU
+      * AMD EPYC 7543 32-Core Processor x 2 sockets
+      * 시스템 메모리 1,024GiB
     * 테스트 환경 내 인터넷 차단, 평가 클라이언트 접속만 허용, 컨테이너 권한 제한 (--cap-drop ALL)
-    * 기동 제한 15분: /v1/models 응답과 1토큰 생성이 모두 성공해야 준비 완료로 판정
-
+    * /v1/models 응답과 1토큰 생성이 모두 성공해야 준비 완료로 판정
   * ##### 인터페이스 규약
     * 0.0.0.0:${PORT}에 GET /v1/models, POST /v1/completions (SSE 스트리밍)
     * POST /v1/completions : stream=true (SSE) 필수
@@ -161,13 +162,14 @@ Final rankings are determined based on throughput (QPS) among participating team
 ### Evaluation Environment
 Participating teams submit their serving servers as Docker images, which are executed by the organizing committee's evaluation server under the following isolated conditions. Teams may freely choose their serving framework (vLLM, SGLang, llama.cpp, custom implementations, etc.).
   * ##### Hardware / Isolation
-    * One GPU: NVIDIA A100 40GB (PCI-E)
-    * Model: Qwen3.5-9B (BF16), mounted read-only at /model (the model must not be included in the Docker image. It will be mounted by the evaluation system)
-    * **GPU memory usage limit: 24GiB (including model weights)**
-    * 8 dedicated CPU cores (cpuset), 128 GiB host memory, 16 GiB shm
+    * One GPU: NVIDIA A100 40GB (PCIe 4.0 x16)
+      * GPU memory usage limit: 24GiB (including model weights)
+      * LLM model: Qwen3.5-9B (BF16), mounted read-only at /model (the model must not be included in the Docker image; it will be mounted by the evaluation system)
+    * CPU
+      * AMD EPYC 7543 32-Core Processor x 2 sockets
+      * System memory: 1,024GiB
     * Internet access disabled within the test environment, only evaluation-client connections permitted, restricted container privileges (--cap-drop ALL)
-    * 15-minute startup limit: both a successful /v1/models response and successful one-token generation are required for readiness
-
+    * Readiness requires both a successful /v1/models response and successful one-token generation
   * ##### Interface Requirements
     * GET /v1/models and POST /v1/completions (SSE streaming) at 0.0.0.0:${PORT}
     * POST /v1/completions : stream=true (SSE) required
