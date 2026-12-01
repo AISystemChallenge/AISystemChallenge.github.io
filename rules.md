@@ -13,7 +13,7 @@ excerpt:
     * **핵심 평가 원칙:** 정확도와 응답 지연시간에 대한 최소 품질 기준을 보장하면서, 해당 조건을 충족하는 시스템 중 비공개 LLM serving 시나리오에서 가장 높은 처리량(QPS)을 달성한 참가팀을 우선 평가함.
     * 정확도 (Accuracy)
       * 각 요청에 대한 출력의 ROUGE-L F1 Score를 기준으로 정확도를 평가
-      * NVIDIA A100에서 Qwen 3.5 9B (Model: BF16, KV Cache: BF16) 환경으로 측정한 값을 Baseline으로 정의
+      * NVIDIA A100에서 Qwen3.5-9B (Model: BF16, KV Cache: BF16) 환경으로 측정한 값을 Baseline으로 정의
       * 다음 두 조건을 모두 충족하는 경우 정확도 기준을 만족한 것으로 판정
         * 평균 정확도: 평균 ROUGE-L F1 Score가 해당 워크로드의 실측 Baseline 대비 95% 이상
         * 개별 요청 정확도: 각 요청의 ROUGE-L F1 Score가 해당 Query의 실측 Baseline 대비 60% 이상
@@ -134,7 +134,7 @@ Final rankings are determined based on throughput (QPS) among participating team
     * **Core Evaluation Principle:** Priority is given to participating teams that achieve the highest throughput (QPS) in undisclosed LLM serving scenarios while satisfying the minimum quality requirements for accuracy and response latency.
     * Accuracy
       * Accuracy is evaluated based on the ROUGE-L F1 Score of the output for each request.
-      * The Baseline is defined as the values measured on an NVIDIA A100 using Qwen 3.5 9B (Model: BF16, KV Cache: BF16).
+      * The Baseline is defined as the values measured on an NVIDIA A100 using Qwen3.5-9B (Model: BF16, KV Cache: BF16).
       * The accuracy requirement is satisfied only when both of the following conditions are met:
         * Average Accuracy: The average ROUGE-L F1 Score is at least 95% of the measured Baseline for the corresponding workload.
         * Per-Request Accuracy: The ROUGE-L F1 Score of each request is at least 60% of the measured Baseline for the corresponding query.
