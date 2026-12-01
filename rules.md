@@ -64,7 +64,7 @@ Base Docker 이미지로 아래 3개 중 하나를 활용하는 것을 추천합
 <hr>
    
 ### 벤치마크
-평가 클라이언트와 예제 시나리오는 <a href="http://github.com/cechallenge/2627">GitHub repository</a>로 제공됩니다.<br>
+평가 클라이언트와 예제 시나리오는 <a href="http://github.com/AISystemChallenge/2627">GitHub repository</a>로 제공됩니다.<br>
 **※ 본 평가는 비공개 시나리오를 사용하므로, 제공된 샘플 시나리오로 측정한 점수는 리더보드 점수와 다를 수 있습니다.**<br><br>
 제공되는 샘플 시나리오는 InfiniteBench의 특정 태스크 일부로 ~수십만 토큰 길이의 요청을 만들어 서버로 보냅니다.
 <hr>
@@ -185,7 +185,7 @@ We recommend using one of the following three base Docker images:
 <hr>
    
 ### Benchmark
-The evaluation client and example scenarios are provided through a <a href="http://github.com/cechallenge/2627">GitHub repository</a>.<br>
+The evaluation client and example scenarios are provided through a <a href="http://github.com/AISystemChallenge/2627">GitHub repository</a>.<br>
 **※ This evaluation uses private scenarios, so scores measured using the provided sample scenarios may differ from leaderboard scores.**<br><br>
 The provided sample scenarios use a subset of tasks from InfiniteBench to generate and send requests of up to hundreds of thousands of tokens to the server.
 <hr>
