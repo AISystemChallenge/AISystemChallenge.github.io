@@ -37,7 +37,7 @@ The AI System Challenge offers an exciting opportunity to turn creative ideas in
         <form name="pop_form0">
           <div id="check">
 		        <input type="checkbox" name="chkbox" value="checkbox" id='chkbox'>
-            <label for="chkbox">오늘 하루동안 보지 않기</label>
+            <label for="chkbox">오늘 하루 동안 보지 않기</label>
 	        </div>
 	        <div id="close">
 		      <a href="javascript:closePop0();">닫기</a>
