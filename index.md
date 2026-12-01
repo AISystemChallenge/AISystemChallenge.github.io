@@ -24,6 +24,7 @@ The main goal of this year's AI System Challenge is to maximize system throughpu
 
 The AI System Challenge offers an exciting opportunity to turn creative ideas into practical solutions, implement and validate them on real systems, and deepen your understanding of AI system technologies. We hope this challenge will help participants gain hands-on problem-solving experience while further developing their creativity and technical skills. We look forward to welcoming everyone who is eager to explore new possibilities in AI systems and high-performance computing and contribute to the advancement of future technologies through creative challenges.
 
+<!--
 <div class="layerPopup" id="layer_popup0" style="visibility: visible;">
     <div class="layerBox" style="width:40%;">
         <h5 class="title"> <b> &lt;Samsung AI System Challenge 26/27&gt; </b></h5>
@@ -40,3 +41,4 @@ The AI System Challenge offers an exciting opportunity to turn creative ideas in
 	        </div>
 	        <div id="close">
 		      <a href="javascript:closePop0();">닫기</a>
+-->
