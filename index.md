@@ -29,7 +29,9 @@ The AI System Challenge offers an exciting opportunity to turn creative ideas in
         <h5 class="title"> <b> &lt;Samsung AI System Challenge 26/27&gt; </b></h5>
         <div class="cont">
         <h4 style="text-align: center; font-weight: bold;">
+			<br>
     		Opens December 1 (Tue) at 2:00 PM!
+			<br>
 		</h4>
         <form name="pop_form0">
           <div id="check">
