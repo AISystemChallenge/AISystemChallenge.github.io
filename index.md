@@ -31,7 +31,7 @@ The AI System Challenge offers an exciting opportunity to turn creative ideas in
         <h4 style="text-align: center; font-weight: bold;">
 			<br>
     		Opens December 1 (Tue) at 2:00 PM!
-			<br>
+			<br><br>
 		</h4>
         <form name="pop_form0">
           <div id="check">
