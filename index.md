@@ -28,9 +28,9 @@ The AI System Challenge offers an exciting opportunity to turn creative ideas in
     <div class="layerBox" style="width:40%;">
         <h5 class="title"> <b> &lt;Samsung AI System Challenge 26/27&gt; </b></h5>
         <div class="cont">
-        <p style="text-align: center; font-weight: bold;">
+        <h3 style="text-align: center; font-weight: bold;">
     		Opens December 1 (Tue) at 2:00 PM!
-		</p>
+		</h3>
         <form name="pop_form0">
           <div id="check">
 		        <input type="checkbox" name="chkbox" value="checkbox" id='chkbox'>
