@@ -164,7 +164,7 @@ excerpt:
                             <span id="time-display">00:00:00.000</span>
                             <span class="dday" id="dday-display">D-0</span>
                         </div>
-                        <div class="open-info">2026-12-10 10:00 (KST) open</div>
+                        <div class="open-info">2026-12-10 10:00 (KST) OPEN</div>
                         <p class="text-muted">Coming soon!</p>
                     </div>
                 </div>
