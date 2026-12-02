@@ -57,7 +57,7 @@ excerpt:
 <hr>
 
 ### 성능 평가 가이드
-  * 모든 참가팀은 <a href="https://flat-river-ab49.samsung-aisc.workers.dev/form/register">Submission</a>에서 참가 등록을 해야 합니다. (최초 1회)
+  * 모든 참가팀은 <a href="https://aisystemchallenge.app.n8n.cloud/form/register">Submission</a>에서 참가 등록을 해야 합니다. (최초 1회)
   * 성능 평가 제출은 팀당 1일 1회로 제한됩니다.<br>
     제출 횟수를 초과한 경우 성능 평가가 진행되지 않으며, 평가 과정에서 오류가 발생한 경우에도 제출 횟수에 포함됩니다.
   * 성능 평가 제출 횟수는 매일 00:00(KST)을 기준으로 초기화됩니다.
@@ -66,7 +66,8 @@ excerpt:
 
 ### Registration
 * ##### To participate in the Samsung AI System Challenge, please click Submission and complete the registration form.
-  * <a href="https://flat-river-ab49.samsung-aisc.workers.dev/form/register">Submission</a>
+  <!-- * <a href="https://flat-river-ab49.samsung-aisc.workers.dev/form/register">Submission</a> -->
+  * <a href="https://aisystemchallenge.app.n8n.cloud/form/register">Submission</a>
   * <a href="https://aisystemchallenge.github.io/submission/">Submission-Guide</a> 
   
   ※ Registration may close early depending on operational circumstances.
@@ -115,7 +116,7 @@ excerpt:
 <hr>
 
 ### Evaluation Submission Guidelines
-  * All participating teams must register through <a href="https://flat-river-ab49.samsung-aisc.workers.dev/form/register">Submission</a>. (Registration is required only once.)
+  * All participating teams must register through <a href="https://aisystemchallenge.app.n8n.cloud/form/register">Submission</a>. (Registration is required only once.)
   * Performance evaluation submissions are limited to once per day per team. <br>
     Submissions exceeding this limit will not be evaluated, and errors occurring during evaluation also count toward the submission limit.
   * The performance evaluation submission count resets daily at 00:00 KST.
