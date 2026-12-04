@@ -12,11 +12,11 @@ excerpt:
   * ##### 최종 순위 산정 기준
     * **핵심 평가 원칙:** 정확도와 응답 지연시간에 대한 최소 품질 기준을 보장하면서, 해당 조건을 충족하는 시스템 중 비공개 LLM serving 시나리오에서 가장 높은 처리량(QPS)을 달성한 참가팀을 우선 평가함.
     * 정확도 (Accuracy)
-      * 각 요청에 대한 출력의 ROUGE-Lsum F1 Score를 기준으로 정확도를 평가
-      * NVIDIA A100에서 Qwen3.5-9B (Model: BF16, KV Cache: BF16) 환경으로 측정한 값을 Baseline으로 정의
+      * 각 요청에 대한 출력의 ROUGE-L F1 Score를 기준으로 정확도를 평가
+      * NVIDIA A100에서 Qwen 3.5 9B (Model: BF16, KV Cache: BF16) 환경으로 측정한 값을 Baseline으로 정의
       * 다음 두 조건을 모두 충족하는 경우 정확도 기준을 만족한 것으로 판정
-        * 평균 정확도: 평균 ROUGE-Lsum F1 Score가 해당 워크로드의 실측 Baseline 대비 95% 이상
-        * 개별 요청 정확도: 각 요청의 ROUGE-Lsum F1 Score가 해당 Query의 실측 Baseline 대비 60% 이상
+        * 평균 정확도: 평균 ROUGE-L F1 Score가 해당 워크로드의 실측 Baseline 대비 95% 이상
+        * 개별 요청 정확도: 각 요청의 ROUGE-L F1 Score가 해당 Query의 실측 Baseline 대비 60% 이상
     * 서비스 수준 목표 (SLO)
       * 응답 지연시간은 TTFT(Time To First Token)와 TPOT(Time Per Output Token)를 기준으로 평가
       * TTFT 및 TPOT의 SLO 임계값은 오프라인 단독 실행(Single Run) 환경에서 다른 워크로드의 간섭 없이 측정한 각 지표의 10배로 설정
@@ -45,13 +45,16 @@ Base Docker 이미지로 아래 3개 중 하나를 활용하는 것을 추천합
 
   * ##### 하드웨어 / 격리
     * GPU 1장: NVIDIA A100 40GB (PCIe 4.0 x16)
-      * GPU 메모리 사용 상한: 24GiB (모델 weight 포함하여 24GiB)
+      * GPU 메모리 사용 상한: 24GiB (모델 weight 포함하여 항상 24GiB)
       * LLM 모델: Qwen3.5-9B (BF16). /model 에 읽기 전용으로 마운트 (모델은 도커 내 포함 금지. 평가 시스템에서 마운트)
     * CPU
       * AMD EPYC 7543 32-Core Processor x 2 sockets
       * 시스템 메모리 1,024GiB
     * 테스트 환경 내 인터넷 차단, 평가 클라이언트 접속만 허용, 컨테이너 권한 제한 (--cap-drop ALL)
+      * Nvidia Driver Version: 590.48.01
+      * Docker내 CPU 가용 메모리 및 shared memory: 512GiB
     * /v1/models 응답과 1토큰 생성이 모두 성공해야 준비 완료로 판정
+      * 컨테이너 시작 후 준비 완료 판정까지 15분
 
   * ##### 인터페이스 규약
     * 0.0.0.0:${PORT}에 GET /v1/models, POST /v1/completions (SSE 스트리밍)
@@ -62,7 +65,7 @@ Base Docker 이미지로 아래 3개 중 하나를 활용하는 것을 추천합
       * SERVED_MODEL_NAME="submission"
       * PORT=8000
 <hr>
-   
+
 ### 벤치마크
 평가 클라이언트와 예제 시나리오는 <a href="http://github.com/AISystemChallenge/2627">GitHub repository</a>로 제공됩니다.<br>
 **※ 본 평가는 비공개 시나리오를 사용하므로, 제공된 샘플 시나리오로 측정한 점수는 리더보드 점수와 다를 수 있습니다.**<br><br>
@@ -133,11 +136,11 @@ Final rankings are determined based on throughput (QPS) among participating team
   * ##### Final Ranking Criteria
     * **Core Evaluation Principle:** Priority is given to participating teams that achieve the highest throughput (QPS) in undisclosed LLM serving scenarios while satisfying the minimum quality requirements for accuracy and response latency.
     * Accuracy
-      * Accuracy is evaluated based on the ROUGE-Lsum F1 Score of the output for each request.
-      * The Baseline is defined as the values measured on an NVIDIA A100 using Qwen3.5-9B (Model: BF16, KV Cache: BF16).
+      * Accuracy is evaluated based on the ROUGE-L F1 Score of the output for each request.
+      * The Baseline is defined as the values measured on an NVIDIA A100 using Qwen 3.5 9B (Model: BF16, KV Cache: BF16).
       * The accuracy requirement is satisfied only when both of the following conditions are met:
-        * Average Accuracy: The average ROUGE-Lsum F1 Score is at least 95% of the measured Baseline for the corresponding workload.
-        * Per-Request Accuracy: The ROUGE-Lsum F1 Score of each request is at least 60% of the measured Baseline for the corresponding query.
+        * Average Accuracy: The average ROUGE-L F1 Score is at least 95% of the measured Baseline for the corresponding workload.
+        * Per-Request Accuracy: The ROUGE-L F1 Score of each request is at least 60% of the measured Baseline for the corresponding query.
     * Service Level Objectives (SLO)
       * Response latency is evaluated using TTFT (Time to First Token) and TPOT (Time per Output Token).
       * The SLO thresholds for TTFT and TPOT are set to ten times the respective values measured in an offline Single Run environment without interference from other workloads.
@@ -166,13 +169,16 @@ We recommend using one of the following three base Docker images:
 
   * ##### Hardware / Isolation
     * One GPU: NVIDIA A100 40GB (PCIe 4.0 x16)
-      * GPU memory usage limit: 24GiB (including model weights)
+      * GPU memory usage limit: 24GiB at all times (including model weights)
       * LLM model: Qwen3.5-9B (BF16), mounted read-only at /model (the model must not be included in the Docker image; it will be mounted by the evaluation system)
     * CPU
       * AMD EPYC 7543 32-Core Processor x 2 sockets
       * System memory: 1,024GiB
     * Internet access disabled within the test environment, only evaluation-client connections permitted, restricted container privileges (--cap-drop ALL)
+      * NVIDIA Driver Version: 590.48.01
+      * Available CPU memory and shared memory within the Docker container: 512GiB
     * Readiness requires both a successful /v1/models response and successful one-token generation
+      * Time allowed from container startup to readiness: 15 minutes
 
   * ##### Interface Requirements
     * GET /v1/models and POST /v1/completions (SSE streaming) at 0.0.0.0:${PORT}
@@ -183,7 +189,7 @@ We recommend using one of the following three base Docker images:
       * SERVED_MODEL_NAME="submission"
       * PORT=8000
 <hr>
-   
+
 ### Benchmark
 The evaluation client and example scenarios are provided through a <a href="http://github.com/AISystemChallenge/2627">GitHub repository</a>.<br>
 **※ This evaluation uses private scenarios, so scores measured using the provided sample scenarios may differ from leaderboard scores.**<br><br>
