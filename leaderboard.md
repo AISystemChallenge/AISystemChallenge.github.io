@@ -177,6 +177,7 @@ excerpt:
                 </div>
 
                 <div id="leaderboard" class="d-none">
+                    ...
                     <!-- 리더보드 내용이 여기에 표시됩니다 -->
                 </div>
 
