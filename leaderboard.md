@@ -254,9 +254,9 @@ excerpt:
                 teamLabel.textContent = team;
 
                 // 소수점 표시 테스트
-                const testQPS = 123.456789;
                 const qpsLabel = document.createElement('span');
-                qpsLabel.textContent = testQPS.toFixed(2);
+                // qpsLabel.textContent = Number(qps).toFixed(2);
+                qpsLabel.textContent = qps;
 
                 card.append(rankLabel, teamLabel, qpsLabel);
                 return card;
