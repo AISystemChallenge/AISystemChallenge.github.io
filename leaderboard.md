@@ -240,35 +240,24 @@ excerpt:
 
         function renderLeaderboard(rows) {
             const leaderboard = document.getElementById('leaderboard');
-
             const cards = rows.map(({ rank, team }) => {
                 const card = document.createElement('div');
                 card.className = 'leaderboard-card row align-items-center mx-0';
-
                 const rankLabel = document.createElement('span');
                 rankLabel.className = 'rank-number col-2';
                 rankLabel.textContent = rank;
-
                 const teamLabel = document.createElement('span');
                 teamLabel.className = 'team-name col-10';
                 teamLabel.textContent = team;
-
-                // 소수점 표시 테스트
-                const qpsLabel = document.createElement('span');
-                // qpsLabel.textContent = Number(qps).toFixed(2);
-                qpsLabel.textContent = qps;
-
-                card.append(rankLabel, teamLabel, qpsLabel);
+                card.append(rankLabel, teamLabel);
                 return card;
             });
-
             if (!cards.length) {
                 const empty = document.createElement('p');
                 empty.className = 'text-muted text-center mt-4';
                 empty.textContent = '공개할 순위가 아직 없습니다.';
                 cards.push(empty);
             }
-
             leaderboard.replaceChildren(...cards);
             leaderboard.classList.remove('d-none');
             document.getElementById('leaderboard-header').classList.toggle('d-none', !rows.length);
