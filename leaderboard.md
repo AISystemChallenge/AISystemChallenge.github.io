@@ -237,31 +237,44 @@ excerpt:
             });
         }
 
+
         function renderLeaderboard(rows) {
             const leaderboard = document.getElementById('leaderboard');
+
             const cards = rows.map(({ rank, team }) => {
                 const card = document.createElement('div');
                 card.className = 'leaderboard-card row align-items-center mx-0';
+
                 const rankLabel = document.createElement('span');
                 rankLabel.className = 'rank-number col-2';
                 rankLabel.textContent = rank;
+
                 const teamLabel = document.createElement('span');
                 teamLabel.className = 'team-name col-10';
                 teamLabel.textContent = team;
-                card.append(rankLabel, teamLabel);
+
+                // 소수점 표시 테스트
+                const testQPS = 123.456789;
+                const qpsLabel = document.createElement('span');
+                qpsLabel.textContent = testQPS.toFixed(2);
+
+                card.append(rankLabel, teamLabel, qpsLabel);
                 return card;
             });
+
             if (!cards.length) {
                 const empty = document.createElement('p');
                 empty.className = 'text-muted text-center mt-4';
                 empty.textContent = '공개할 순위가 아직 없습니다.';
                 cards.push(empty);
             }
+
             leaderboard.replaceChildren(...cards);
             leaderboard.classList.remove('d-none');
             document.getElementById('leaderboard-header').classList.toggle('d-none', !rows.length);
             document.getElementById('error').classList.add('d-none');
         }
+
 
         async function fetchLeaderboard() {
             try {
