@@ -47,3 +47,20 @@ The AI System Challenge offers an exciting opportunity to turn creative ideas in
 	        <div id="close">
 		      <a href="javascript:closePop0();">닫기</a>
 -->
+
+<div class="layerPopup" id="layer_popup0" style="visibility: visible;">
+    <div class="layerBox" style="width:40%;">
+        <h5 class="title"> <b> 🔒 12/11 </b></h5>
+        <div class="cont">
+        <h4 style="text-align: center; font-weight: bold;">
+			Leaderboard가 업데이트 됐습니다.
+    		<br><br>
+			Samsung AI System Challenge 사무국 드림
+		</h4>
+        <form name="pop_form0">
+          <div id="check">
+		        <input type="checkbox" name="chkbox" value="checkbox" id='chkbox'>
+            <label for="chkbox">오늘 하루 동안 보지 않기</label>
+	        </div>
+	        <div id="close">
+		      <a href="javascript:closePop0();">닫기</a>
