@@ -27,9 +27,9 @@ The AI System Challenge offers an exciting opportunity to turn creative ideas in
 <!--
 <div class="layerPopup" id="layer_popup0" style="visibility: visible;">
     <div class="layerBox" style="width:40%;">
-        <h5 class="title"> <b> 🔒 참가 접수 조기 마감 안내 🔒 </b></h5>
+        <h4 class="title"> <b> 🔒 참가 접수 조기 마감 안내 🔒 </b></h4>
         <div class="cont">
-        <h4 style="text-align: center; font-weight: bold;">
+        <h6 style="text-align: center; font-weight: bold;">
     		Samsung AI System Challenge 26/27에 보내주신 뜨거운 관심과 성원에 진심으로 감사드립니다.<br>
 			새로운 도전에 나서 주신 학생 여러분과 학생들의 참여를 독려하고 대회에 많은 관심과 도움을 보내주신 교수님 및 관계자 여러분께도 깊은 감사의 말씀을 드립니다.<br>
 			많은 관심과 참여 속에 대회 참가 접수가 조기 마감되었음을 알려드립니다.<br>
@@ -38,26 +38,6 @@ The AI System Challenge offers an exciting opportunity to turn creative ideas in
 			아쉽게도 조기 마감으로 이번 대회에 함께하지 못하신 분들께는 너른 양해를 부탁드리며, 다음 대회에서 반갑게 만나 뵐 수 있기를 기대합니다.<br>
 			함께해 주시는 모든 분께 다시 한번 진심으로 감사드립니다.<br><br>
 			Samsung AI System Challenge 사무국 드림
-		</h4>
-        <form name="pop_form0">
-          <div id="check">
-		        <input type="checkbox" name="chkbox" value="checkbox" id='chkbox'>
-            <label for="chkbox">오늘 하루 동안 보지 않기</label>
-	        </div>
-	        <div id="close">
-		      <a href="javascript:closePop0();">닫기</a>
--->
-
-<div class="layerPopup" id="layer_popup0" style="visibility: visible;">
-    <div class="layerBox" style="width:40%;">
-        <h5 class="title"> <b> 🔒 12/11 </b></h5>
-        <div class="cont">
-        <h6 style="text-align: center; font-weight: bold;">
-			<br><br>
-			Leaderboard가 업데이트 됐습니다.
-    		<br><br>
-			Samsung AI System Challenge 사무국 드림
-			<br><br>
 		</h6>
         <form name="pop_form0">
           <div id="check">
@@ -66,3 +46,4 @@ The AI System Challenge offers an exciting opportunity to turn creative ideas in
 	        </div>
 	        <div id="close">
 		      <a href="javascript:closePop0();">닫기</a>
+-->
