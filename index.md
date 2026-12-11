@@ -27,7 +27,7 @@ The AI System Challenge offers an exciting opportunity to turn creative ideas in
 <!--
 <div class="layerPopup" id="layer_popup0" style="visibility: visible;">
     <div class="layerBox" style="width:40%;">
-        <h5 class="title"> <b> &lt;참가 접수 조기 마감 안내&gt; </b></h5>
+        <h5 class="title"> <b> 🔒 참가 접수 조기 마감 안내 🔒 </b></h5>
         <div class="cont">
         <h4 style="text-align: center; font-weight: bold;">
     		Samsung AI System Challenge 26/27에 보내주신 뜨거운 관심과 성원에 진심으로 감사드립니다.<br>
