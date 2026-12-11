@@ -52,11 +52,13 @@ The AI System Challenge offers an exciting opportunity to turn creative ideas in
     <div class="layerBox" style="width:40%;">
         <h5 class="title"> <b> 🔒 12/11 </b></h5>
         <div class="cont">
-        <h4 style="text-align: center; font-weight: bold;">
+        <h6 style="text-align: center; font-weight: bold;">
+			<br><br>
 			Leaderboard가 업데이트 됐습니다.
     		<br><br>
 			Samsung AI System Challenge 사무국 드림
-		</h4>
+			<br><br>
+		</h6>
         <form name="pop_form0">
           <div id="check">
 		        <input type="checkbox" name="chkbox" value="checkbox" id='chkbox'>
