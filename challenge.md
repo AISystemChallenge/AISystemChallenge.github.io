@@ -35,7 +35,7 @@ excerpt:
 * ##### 1차 성능 평가
   * **평가 기준:** 사무국이 지정한 SLO를 충족하고, Baseline 대비 95% 이상의 정확도를 확보한 경우에 한하여 유효한 평가 결과로 인정
   * **순위 산정:** 유효한 평가 결과를 대상으로 QPS가 높은 순서대로 리더보드 순위 산정
-  * **리더보드 운영:** 2026년 12월 10일부터 평가 결과 공개 및 주기적 업데이트(12월 20일 이후 비공개 전환)
+  * **리더보드 운영:** 2026년 12월 10일부터 평가 결과 공개 및 주기적 업데이트(12월 28일부터 비공개 전환)
   * **기록 반영:** 동일한 팀이 소스코드를 여러 차례 제출한 경우, 유효한 평가 결과 중 가장 높은 QPS를 해당 팀의 기록으로 반영
   * **제출 제한:** 팀당 1일 최대 1회 소스코드 제출 가능
 
@@ -94,7 +94,7 @@ excerpt:
 * ##### Stage 1 Performance Evaluation
   * **Evaluation Criteria:** Only results that meet the SLO requirements specified by the organizers and achieve an accuracy level of at least 95% relative to the Baseline will be considered valid.
   * **Ranking:** Valid evaluation results will be ranked on the Leaderboard in descending order of QPS.
-  * **Leaderboard Operation:** Evaluation results will be published starting December 10, 2026, and updated periodically (results will become private after December 20).
+  * **Leaderboard Operation:** Evaluation results will be published starting December 10, 2026, and updated periodically (results will become private from December 28).
   * **Record Selection:** If a team submits its source code multiple times, its highest QPS among valid evaluation results will be used as the team's record.
   * **Submission Limit:** Each team may submit its source code at most once per day.
 
