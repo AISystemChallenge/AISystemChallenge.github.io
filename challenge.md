@@ -68,9 +68,8 @@ excerpt:
 
 ### Registration
 * ##### To participate in the Samsung AI System Challenge, please click Submission and complete the registration form.
-  <!-- * <a href="https://flat-river-ab49.samsung-aisc.workers.dev/form/register">Submission</a> -->
   * <a href="https://aisystemchallenge.app.n8n.cloud/form/register">Submission</a>
-  * <a href="https://aisystemchallenge.github.io/submission/">Submission-Guide</a> 
+  * <a href="https://aisystemchallenge.github.io/submission/">Submission-Guide</a>
   
   ※ Registration may close early depending on operational circumstances.
 <hr>
@@ -79,8 +78,8 @@ excerpt:
 * ##### Eligible Participants
   Undergraduate and graduate students currently enrolled at universities in South Korea as of December 1, 2026 (aged 14 or older). <br>
   ※ Participants must meet all the following requirements (as of December 1, 2026):
-  1. They must be enrolled at a university in South Korea and must not be deferring graduation.
-  2. They must not be employed by a company or research institute (including individuals undergoing academic training and student researchers affiliated with companies or government-funded research institutes). 
+  1. They must be enrolled at a university in South Korea and must not be on a leave of absence or deferring graduation.
+  2. They must not be employed by a company or research institute (including individuals undergoing academic training and student researchers affiliated with companies or government-funded research institutes).
   
   ※ Teams shortlisted for awards must submit proof of enrollment or equivalent supporting documentation to verify their eligibility.
   
@@ -97,14 +96,14 @@ excerpt:
   * **Evaluation Criteria:** Only results that meet the SLO requirements specified by the organizers and achieve an accuracy level of at least 95% relative to the Baseline will be considered valid.
   * **Ranking:** Valid evaluation results will be ranked on the Leaderboard in descending order of QPS.
   * **Leaderboard Operation:** Evaluation results will be published starting December 10, 2026, and updated periodically (results will become private from December 28).
-  * **Record Selection:** If a team submits its source code multiple times, its highest QPS among valid evaluation results will be used as the team's record.
+  * **Record Selection:** The performance evaluation result of each team's last submission made by the submission deadline will be used to select teams advancing to the Stage 2 Presentation Evaluation.
   * **Submission Limit:** Each team may submit its source code at most once per day.
 
 ※ For detailed competition evaluation rules and restrictions, please refer to <a href="https://aisystemchallenge.github.io/rules/">Rules</a>.
 
 * ##### Stage 2 Presentation Evaluation
   * Selection of Teams for Evaluation
-    * Selection Criteria: Based on the Stage 1 evaluation results, the organizers will verify the validity of the results and compliance with competition rules, then select teams in descending order of QPS from among those that pass verification.
+    * Selection Criteria: The organizers will verify the validity of the evaluation results of each team's final submission and its compliance with competition rules, then select teams in descending order of QPS from among those that pass verification.
     * Teams Selected: Top eight teams
   * Offline Presentations
     * Date: January 17, 2027 (Sun)
@@ -121,6 +120,12 @@ excerpt:
   * All participating teams must register through <a href="https://aisystemchallenge.app.n8n.cloud/form/register">Submission</a>. (Registration is required only once.)
   * Performance evaluation submissions are limited to once per day per team. <br>
     Submissions exceeding this limit will not be evaluated, and errors occurring during evaluation also count toward the submission limit.
+  * The performance evaluation submission count resets daily at 00:00 KST.
+  * The Stage 1 performance evaluation submission deadline is January 2, 2027 (Sat), at 23:59:59 KST. The last submission made by the deadline will be recognized as the final submission.
+
+  ※ Only one final submission per team will be considered for the final evaluation.
+<hr>
+
   * The performance evaluation submission count resets daily at 00:00 KST.
   * The Stage 1 performance evaluation submission deadline is January 2, 2027 (Sat), at 23:59:59 KST. The highest valid QPS among results submitted by the deadline will be used for evaluation.
 <hr>
