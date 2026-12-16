@@ -221,12 +221,12 @@ excerpt:
 
         function parseRankCsv(csv) {
             const [header, ...rows] = csv.replace(/\r?\n$/, '').split(/\r?\n/);
-            if (header !== 'rank,team' || rows.length > 10) {
+            if (header !== 'rank,team' || rows.length > 30) {
                 throw new Error('Invalid leaderboard CSV');
             }
             const seen = new Set();
             return rows.map((row, index) => {
-                const match = /^([1-9]|10),"((?:[^"]|"")*)"$/.exec(row);
+                const match = /^([1-9]|[12][0-9]|30),"((?:[^"]|"")*)"$/.exec(row);
                 const rank = index + 1;
                 const team = match?.[2].replace(/""/g, '"');
                 if (Number(match?.[1]) !== rank || !team?.trim() || seen.has(team)) {
