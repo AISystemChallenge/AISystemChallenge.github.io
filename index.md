@@ -29,7 +29,7 @@ The AI System Challenge offers an exciting opportunity to turn creative ideas in
     <div class="layerBox" style="width:40%;">
         <h4 class="title"> <b> 🔒 참가 접수 조기 마감 안내 🔒 </b></h4>
         <div class="cont">
-        <h6 style="text-align: center; font-weight: bold;">
+        <h6 style="text-align: left; font-weight: bold;">
     		Samsung AI System Challenge 26/27에 보내주신 뜨거운 관심과 성원에 진심으로 감사드립니다.<br>
 			새로운 도전에 나서 주신 학생 여러분과 학생들의 참여를 독려하고 대회에 많은 관심과 도움을 보내주신 교수님 및 관계자 여러분께도 깊은 감사의 말씀을 드립니다.<br>
 			많은 관심과 참여 속에 대회 참가 접수가 마감됐음을 알려드립니다.<br>
