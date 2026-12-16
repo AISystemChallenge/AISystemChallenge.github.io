@@ -248,8 +248,8 @@ Unauthorized modification of evaluation programs or performance measurements, su
 ##### 9. Misconduct and Disqualification
 Participants may be disqualified for violating the above rules or engaging in any other conduct that undermines the fairness and integrity of the competition, including manipulation of evaluation results or obtaining unfair advantages, even if such conduct is not explicitly covered by the stated rules.
 
-##### 10. Leaderboard and Final Evaluation
-Scores and rankings displayed on the leaderboard are provisional. Final evaluation results will be confirmed only after verifying the reproducibility of submissions and their compliance with competition rules.
+##### 10. Ranking Announcements and Teams Selection for Stage 2 Presentation
+Rankings announced during the competition are provisional. Teams advancing to the Stage 2 Presentation Evaluation will be selected after verifying the reproducibility of their final submissions and their compliance with competition rules.
 
 ##### 11. Changes to Competition Rules and Announcements
 The organizer reserves the right to modify competition rules and evaluation procedures when necessary to ensure fair competition. Any changes and their effective dates will be announced on the official competition website.
