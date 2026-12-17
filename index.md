@@ -24,17 +24,20 @@ The main goal of this year's AI System Challenge is to maximize system throughpu
 
 The AI System Challenge offers an exciting opportunity to turn creative ideas into practical solutions, implement and validate them on real systems, and deepen your understanding of AI system technologies. We hope this challenge will help participants gain hands-on problem-solving experience while further developing their creativity and technical skills. We look forward to welcoming everyone who is eager to explore new possibilities in AI systems and high-performance computing and contribute to the advancement of future technologies through creative challenges.
 
-<!-- font-weight: bold; -->
+
 <div class="layerPopup" id="layer_popup0" style="visibility: visible;">
     <div class="layerBox" style="width:40%;">
         <h4 class="title"> <b> 🔒 참가 접수 조기 마감 안내 🔒 </b></h4>
         <div class="cont">
         <h7 style="text-align: left; ">
+			<!-- 
     		&emsp;Samsung AI System Challenge 26/27에 보내주신 뜨거운 관심과 성원에 진심으로 감사드립니다. 새로운 도전에 나서 주신 학생 여러분과 학생들의 참여를 독려하고 대회에 많은 관심과 도움을 보내주신 교수님 및 관계자 여러분께도 깊은 감사의 말씀을 드립니다.<br>
 			&emsp;많은 관심과 참여 속에 대회 참가 접수가 마감됐음을 알려드립니다. 참가 등록을 완료한 팀은 기존에 안내된 대회 일정 및 평가 절차에 따라 참여하실 수 있습니다.<br>
 			&emsp;사무국은 보내주신 관심과 기대에 부응하고, 참가팀 모두가 자신의 역량을 충분히 발휘하며 의미 있는 경험을 쌓을 수 있도록 남은 대회 운영에 최선을 다하겠습니다. 아쉽게도 조기 마감으로 이번 대회에 함께하지 못하신 분들께는 너른 양해를 부탁드리며, 다음 대회에서 반갑게 만나 뵐 수 있기를 기대합니다.<br>
 			&emsp;다시 한번 진심으로 감사드립니다.<br><br>
 			Samsung AI System Challenge 사무국 드림<br><br>
+			-->
+			&emsp;많은 관심과 참여 속에 대회 참가 접수가 마감됐음을 알려드립니다.
 		</h7>
         <form name="pop_form0">
           <div id="check">
@@ -43,4 +46,3 @@ The AI System Challenge offers an exciting opportunity to turn creative ideas in
 	        </div>
 	        <div id="close">
 		      <a href="javascript:closePop0();">닫기</a>
-<!-- -->
