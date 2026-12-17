@@ -29,13 +29,18 @@ The AI System Challenge offers an exciting opportunity to turn creative ideas in
     <div class="layerBox" style="width:40%;">
         <h4 class="title"> <b> 🔒 참가 접수 조기 마감 안내 🔒 </b></h4>
         <div class="cont">
-        <h7 style="text-align: center; ">
-			많은 관심과 참여 속에 대회 참가 접수가 마감됐음을 알려드립니다.
-		</h7>
-        <form name="pop_form0">
-          <div id="check">
-		        <input type="checkbox" name="chkbox" value="checkbox" id='chkbox'>
-            <label for="chkbox">오늘 하루 동안 보지 않기</label>
-	        </div>
-	        <div id="close">
-		      <a href="javascript:closePop0();">닫기</a>
+            <p style="text-align: center;">
+                많은 관심과 참여 속에 대회 참가 접수가 마감됐음을 알려드립니다.
+            </p>
+            <form name="pop_form0">
+                <div id="check">
+                    <input type="checkbox" name="chkbox" value="checkbox" id='chkbox'>
+                    <label for="chkbox">오늘 하루 동안 보지 않기</label>
+                </div>
+                <div id="close">
+                    <a href="javascript:closePop0();">닫기</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
