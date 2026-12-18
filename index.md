@@ -51,7 +51,8 @@ The AI System Challenge offers an exciting opportunity to turn creative ideas in
         </h4>
         <div class="cont">
             <p style="text-align: center;">
-                홈페이지의 Challenge 및 Rules에 반영된 변경 사항을 확인하시어 최종 제출에 유의해 주시기 바랍니다.
+                홈페이지의 Challenge 및 Rules에 반영된 변경 사항을 확인하시어<br>
+                최종 제출에 유의해 주시기 바랍니다.
             </p>
             <form name="pop_form1" style="display: flex; justify-content: space-between; align-items: center;">
                 <div id="check1">
