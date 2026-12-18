@@ -23,8 +23,9 @@ excerpt:
     </tr>
     <tr>
         <td colspan="1"> &emsp;※ <a href="https://aisystemchallenge.github.io/leaderboard/">성능 평가 및 리더보드 운영</a> </td>
-        <td colspan="1"> 공개 : 2026년 12월 10일 (목) 10:00 ~ 2026년 12월 27일 (일) 23:59:59 <br>
-                         비공개 : 2026년 12월 28일 (월) 00:00 ~ 2027년 1월 2일 (토) 23:59:59 </td>
+      <td colspan="1">
+    공&ensp;개 : 2026년 12월 10일(목) 10:00 ~ 2026년 12월 <del>20일(일)</del> → <strong>27일(일) 23:59:59</strong><br>
+    비공개 : 2026년 12월 <del>21일(월)</del> → <strong>28일(월) 00:00</strong> ~ 2027년 1월 2일(토) 23:59:59
     </tr>
     <tr>
         <td colspan="1"> 2차 오프라인 </td>
