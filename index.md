@@ -47,7 +47,7 @@ The AI System Challenge offers an exciting opportunity to turn creative ideas in
 <div class="layerPopup" id="layer_popup1" style="visibility: visible;">
     <div class="layerBox" style="width:50%;">
         <h4 class="title">
-            <b>📢 최종 제출물 인정 기준 변경 및 리더보드 공개 기간 연장 안내</b>
+            <b>📢 최종 제출물 기준 변경 및 리더보드 공개 기간 연장 안내</b>
         </h4>
         <div class="cont">
             <p style="text-align: center;">
