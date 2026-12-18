@@ -6,7 +6,7 @@ feature_image: "/assets/logos/banner_AISC2026_20.png"
 excerpt:
 ---
 
-**최종 수정일: 2026년 12월 4일 14:00 KST (Last Updated: Dec. 4, 2026, 2pm KST)**
+**최종 수정일: 2026년 12월 16일 17:00 KST (Last Updated: Dec. 16, 2026, 5pm KST)**
 
 ### 평가 기준
 사무국 평가 클라이언트가 사전 정의된 시나리오에 따라 참가팀 서버에 요청을 전송하고, **처리량(QPS), 응답 지연시간(SLO), 정확도(Accuracy)** 를 측정합니다.<br>
