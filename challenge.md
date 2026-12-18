@@ -80,9 +80,9 @@ excerpt:
   * 모든 참가팀은 <a href="https://aisystemchallenge.app.n8n.cloud/form/register">Submission</a>에서 참가 등록을 해야 합니다. (최초 1회)
   * 성능 평가 제출은 팀당 1일 1회로 제한됩니다.<br>
     제출 횟수를 초과한 경우 성능 평가가 진행되지 않으며, 평가 과정에서 오류가 발생한 경우에도 제출 횟수에 포함됩니다.
-  * 성능 평가 제출 횟수는 매일 00:00(KST)을 기준으로 초기화됩니다.
+* 성능 평가 제출 횟수는 매일 00:00(KST)을 기준으로 초기화됩니다.
 * 1차 성능 평가 제출 마감은 2027년 1월 2일(토) 23:59:59이며, ~~마감 시각까지 제출된 결과 중 가장 높은 유효 QPS를 평가에 반영합니다.~~<br>
-  &emsp;&emsp;&emsp;&emsp;&emsp&emsp;&emsp;&emsp;&emsp;&emsp**마감 시각까지 제출된 마지막 제출 건을 최종 제출물로 인정합니다.**
+  &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;**마감 시각까지 제출된 마지막 제출 건을 최종 제출물로 인정합니다.**
 
 **※ 팀별 최종 제출물 1건만을 최종 평가 대상으로 인정합니다.**
 <hr>
