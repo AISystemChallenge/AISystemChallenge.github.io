@@ -66,7 +66,3 @@ The AI System Challenge offers an exciting opportunity to turn creative ideas in
         </div>
     </div>
 </div>
-            </form>
-        </div>
-    </div>
-</div>
