@@ -62,7 +62,7 @@ excerpt:
 
 * ##### 2차 발표 평가
   * 평가 대상 선정
-  * 선정 기준: ~~1차 평가 결과를 바탕으로 사무국에서 평가 결과의 유효성 및 대회 규칙 준수 여부를 검증하고, 이상이 없는 팀 중 QPS가 높은 순서대로 선정~~<br>
+    * 선정 기준: ~~1차 평가 결과를 바탕으로 사무국에서 평가 결과의 유효성 및 대회 규칙 준수 여부를 검증하고, 이상이 없는 팀 중 QPS가 높은 순서대로 선정~~<br>
   &emsp;&emsp;&emsp;&emsp;&ensp;→ **최종 제출물**의 평가 결과 유효성 및 대회 규칙 준수 여부를 검증하고, 검증을 통과한 팀 중 QPS가 높은 순서로 선정
     * 선정 대상: 상위 8개 팀
   * 오프라인 발표
@@ -117,14 +117,16 @@ excerpt:
   * **Evaluation Criteria:** Only results that meet the SLO requirements specified by the organizers and achieve an accuracy level of at least 95% relative to the Baseline will be considered valid.
   * **Ranking:** Valid evaluation results will be ranked on the Leaderboard in descending order of QPS.
   * **Leaderboard Operation:** Evaluation results will be published starting December 10, 2026, and updated periodically (results will become private from December 28).
-  * **Record Selection:** The performance evaluation result of each team's last submission made by the submission deadline will be used to select teams advancing to the Stage 2 Presentation Evaluation.
+  * ~~**Record Selection:** The performance evaluation result of each team's last submission made by the submission deadline will be used to select teams advancing to the Stage 2 Presentation Evaluation.~~
+  * **Record Selection:** The performance evaluation results of the final submission made by the submission deadline will be taken into account when selecting teams to advance to the second round of presentations.
   * **Submission Limit:** Each team may submit its source code at most once per day.
 
 ※ For detailed competition evaluation rules and restrictions, please refer to <a href="https://aisystemchallenge.github.io/rules/">Rules</a>.
 
 * ##### Stage 2 Presentation Evaluation
   * Selection of Teams for Evaluation
-    * Selection Criteria: The organizers will verify the validity of the evaluation results of each team's final submission and its compliance with competition rules, then select teams in descending order of QPS from among those that pass verification.
+    * ~~Selection Criteria: The organizers will verify the validity of the evaluation results of each team's final submission and its compliance with competition rules, then select teams in descending order of QPS from among those that pass verification.~~
+    * Selection Criteria: The validity of the evaluation results for final submissions and compliance with competition rules will be verified; among the teams that pass this verification, those with the highest QPS will be selected.
     * Teams Selected: Top eight teams
   * Offline Presentations
     * Date: January 17, 2027 (Sun)
@@ -142,7 +144,8 @@ excerpt:
   * Performance evaluation submissions are limited to once per day per team. <br>
     Submissions exceeding this limit will not be evaluated, and errors occurring during evaluation also count toward the submission limit.
   * The performance evaluation submission count resets daily at 00:00 KST.
-  * The Stage 1 performance evaluation submission deadline is January 2, 2027 (Sat), at 23:59:59 KST. The last submission made by the deadline will be recognized as the final submission.
+  * ~~The Stage 1 performance evaluation submission deadline is January 2, 2027 (Sat), at 23:59:59 KST. The last submission made by the deadline will be recognized as the final submission.~~
+  * The Stage 1 performance evaluation submission deadline is January 2, 2027 (Sat), at 23:59:59 KST. The final submission received by this deadline will be accepted as the definitive submission.
 
   ※ Only one final submission per team will be considered for the final evaluation.
 <hr>
