@@ -343,12 +343,12 @@ excerpt:
                 비공개 전환 이후에도 대회 종료 시까지 성능 평가 제출은 가능합니다.
             </p>
             <form name="pop_form2">
-                <div id="check">
+                <div id="check2">
                     <input type="checkbox" name="chkbox" value="checkbox" id="chkbox2">
                     <label for="chkbox2">오늘 하루 동안 보지 않기</label>
                 </div>
-                <div id="close">
-                    <a href="javascript:closePop2();">닫기</a>
+                <div id="close2">
+                    <a href="javascript:closePop();">닫기</a>
                 </div>
             </form>
         </div>
