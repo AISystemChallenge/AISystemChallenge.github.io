@@ -18,6 +18,13 @@ function closePop1() {
     document.all['layer_popup1'].style.visibility = "hidden";
 }
 
+function closePop2() {
+    if (document.pop_form2.chkbox.checked){
+        setCookie( "leaderboard_popup2", "done", 1 );
+    }
+    document.all['layer_popup2'].style.visibility = "hidden";
+}
+
 cookiedata = document.cookie;   
 if ( cookiedata.indexOf("maindiv=done") < 0 ){     
     document.all['layer_popup0'].style.visibility = "visible";
