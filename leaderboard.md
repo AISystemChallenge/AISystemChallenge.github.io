@@ -333,7 +333,7 @@ excerpt:
 </html>
 
 <div class="layerPopup" id="layer_popup2" style="visibility: visible;">
-    <div class="layerBox" style="width:40%;">
+    <div class="layerBox" style="width:50%;">
         <h4 class="title"> 
           <b> 🔒 리더보드 비공개 전환 안내 🔒 </b>
         </h4>
