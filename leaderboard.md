@@ -196,6 +196,9 @@ excerpt:
         const RANK_CSV = '/rank/rank2026.csv';
         // 오픈 시간 설정 (2026년 12월 10일 10:00:00 KST)
         const OPEN_TIME = new Date('2026-12-10T10:00:00+09:00');
+        // 비공개 시간 설정 (2026년 12월 28일 00:00:00 KST)
+        const CLOSE_TIME = new Date('2026-12-28T00:00:00+09:00');
+        
         let countdownInterval;
         let refreshInterval;
 
@@ -323,4 +326,3 @@ excerpt:
         </div>
     </div>
 </div>
-
