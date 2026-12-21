@@ -342,7 +342,7 @@ excerpt:
                 리더보드는 2026년 12월 28일 00:00(KST)부터 비공개로 전환됩니다.<br>
                 비공개 전환 이후에도 대회 종료 시까지 성능 평가 제출은 가능합니다.<br>
             </p>
-            <form name="pop_form2" style="display: flex; justify-content: space-between; align-items: center;">
+            <form name="pop_form2" style="display: flex; justify-content: space-between; align-items: center; margin-top: 20px;">
                 <div id="check2">
                     <input type="checkbox" name="chkbox" value="checkbox" id="chkbox2">
                     <label for="chkbox2">오늘 하루 동안 보지 않기</label>
