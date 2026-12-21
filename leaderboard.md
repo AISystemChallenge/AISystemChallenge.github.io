@@ -333,14 +333,14 @@ excerpt:
 </html>
 
 <div class="layerPopup" id="layer_popup2" style="visibility: visible;">
-    <div class="layerBox" style="width:50%;">
+    <div class="layerBox" style="width:40%;">
         <h4 class="title"> 
           <b> 🔒 리더보드 비공개 전환 안내 🔒 </b>
         </h4>
         <div class="cont">
             <p style="text-align: center;">
                 리더보드는 2026년 12월 28일 00:00(KST)부터 비공개로 전환됩니다.<br>
-                비공개 전환 이후에도 대회 종료 시까지 성능 평가 제출은 가능합니다.
+                비공개 전환 이후에도 대회 종료 시까지 성능 평가 제출은 가능합니다.<br>
             </p>
             <form name="pop_form2" style="display: flex; justify-content: space-between; align-items: center;">
                 <div id="check2">
