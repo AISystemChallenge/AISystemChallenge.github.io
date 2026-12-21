@@ -283,8 +283,34 @@ excerpt:
 
         function openLeaderboard() {
             document.getElementById('preparing').classList.add('d-none');
+
+            function checkCloseTime() {
+                if (Date.now() >= CLOSE_TIME.getTime()) {
+                    document.getElementById('leaderboard-header').style.display = 'none';
+                    document.getElementById('leaderboard').style.display = 'none';
+                    document.getElementById('loading').classList.add('d-none');
+                    document.getElementById('error').classList.add('d-none');
+                    clearInterval(refreshInterval);
+                    return true;
+                }
+                return false;
+            }
+
+            if (checkCloseTime()) return;
+
             fetchLeaderboard();
-            refreshInterval = setInterval(fetchLeaderboard, 60000);
+
+            refreshInterval = setInterval(() => {
+                if (!checkCloseTime()) {
+                    fetchLeaderboard();
+                }
+            }, 60000);
+
+            const closeTimer = setInterval(() => {
+                if (checkCloseTime()) {
+                    clearInterval(closeTimer);
+                }
+            }, 1000);
         }
 
         document.addEventListener('DOMContentLoaded', () => {
