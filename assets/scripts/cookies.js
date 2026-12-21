@@ -26,11 +26,18 @@ function closePop2() {
 }
 
 cookiedata = document.cookie;   
-if ( cookiedata.indexOf("maindiv=done") < 0 ){     
-    document.all['layer_popup0'].style.visibility = "visible";
-    document.all['layer_popup1'].style.visibility = "visible";
+
+if (document.getElementById('layer_popup0')) {
+    document.getElementById('layer_popup0').style.visibility =
+        cookiedata.indexOf("home_popup0=done") < 0 ? "visible" : "hidden";
 }
-else {
-    document.all['layer_popup0'].style.visibility = "hidden";
-    document.all['layer_popup1'].style.visibility = "hidden";
+
+if (document.getElementById('layer_popup1')) {
+    document.getElementById('layer_popup1').style.visibility =
+        cookiedata.indexOf("home_popup1=done") < 0 ? "visible" : "hidden";
+}
+
+if (document.getElementById('layer_popup2')) {
+    document.getElementById('layer_popup2').style.visibility =
+        cookiedata.indexOf("leaderboard_popup2=done") < 0 ? "visible" : "hidden";
 }
