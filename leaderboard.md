@@ -348,7 +348,7 @@ excerpt:
                     <label for="chkbox2">오늘 하루 동안 보지 않기</label>
                 </div>
                 <div id="close2">
-                    <a href="javascript:closePop();">닫기</a>
+                    <a href="javascript:closePop2();">닫기</a>
                 </div>
             </form>
         </div>
