@@ -26,41 +26,23 @@ The AI System Challenge offers an exciting opportunity to turn creative ideas in
 
 
 <div class="layerPopup" id="layer_popup0" style="visibility: visible;">
-    <div class="layerBox" style="width:40%;">
-        <h4 class="title"> <b> 🔒 참가 접수 조기 마감 안내 🔒 </b></h4>
+    <div class="layerBox" style="width:50%;">
+        <h4 class="title">
+            <b>📢 [긴급 공지] 평가 일시 중단 및 기간 연장 안내</b>
+        </h4>
         <div class="cont">
             <p style="text-align: center;">
-                많은 관심과 참여 속에 대회 참가 접수가 마감됐음을 알려드립니다.
+                서버 장애로 12월 31일 오후 1시 이후 평가가 일시 중단되었으며,<br>
+                시스템 복구 후 평가 중단 기간만큼 평가 기간을 연장할 예정입니다.<br>
+                자세한 사항은 Q&A를 확인해 주시기 바랍니다.
             </p>
             <form name="pop_form0">
                 <div id="check">
-                    <input type="checkbox" name="chkbox" value="checkbox" id='chkbox'>
+                    <input type="checkbox" name="chkbox" value="checkbox" id="chkbox">
                     <label for="chkbox">오늘 하루 동안 보지 않기</label>
                 </div>
                 <div id="close">
                     <a href="javascript:closePop0();">닫기</a>
-                </div>
-            </form>
-        </div>
-    </div>
-</div>
-<div class="layerPopup" id="layer_popup1" style="visibility: visible;">
-    <div class="layerBox" style="width:50%;">
-        <h4 class="title">
-            <b>📢 최종 제출물 기준 변경 및 리더보드 공개 기간 연장 안내</b>
-        </h4>
-        <div class="cont">
-            <p style="text-align: center;">
-                홈페이지의 Challenge 및 Rules에 반영된 변경 사항을 확인하시어<br>
-                최종 제출에 유의해 주시기 바랍니다.
-            </p>
-            <form name="pop_form1" style="display: flex; justify-content: space-between; align-items: center;">
-                <div id="check1">
-                    <input type="checkbox" name="chkbox" value="checkbox" id="chkbox1">
-                    <label for="chkbox1">오늘 하루 동안 보지 않기</label>
-                </div>
-                <div id="close1">
-                    <a href="javascript:closePop1();">닫기</a>
                 </div>
             </form>
         </div>
