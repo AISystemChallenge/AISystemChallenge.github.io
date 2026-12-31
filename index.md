@@ -32,7 +32,7 @@ The AI System Challenge offers an exciting opportunity to turn creative ideas in
         </h4>
         <div class="cont">
             <p style="text-align: center;">
-                서버 장애로 12월 31일 오후 1시 이후 평가가 일시 중단되었으며,<br>
+                서버 장애로 12월 31일 오후 1시 이후 평가가 일시 중단되고있으며,<br>
                 시스템 복구 후 평가 중단 기간만큼 평가 기간을 연장할 예정입니다.<br>
                 자세한 사항은 Q&A를 확인해 주시기 바랍니다.
             </p>
