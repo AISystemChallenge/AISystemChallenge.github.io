@@ -28,12 +28,12 @@ The AI System Challenge offers an exciting opportunity to turn creative ideas in
 <div class="layerPopup" id="layer_popup0" style="visibility: visible;">
     <div class="layerBox" style="width:50%;">
         <h4 class="title">
-            <b>📢 [긴급 공지] 평가 일시 중단 및 기간 연장 안내</b>
+            <b>📢 평가 재개 및 최종 제출 마감 연장 안내</b>
         </h4>
         <div class="cont">
             <p style="text-align: center;">
-                서버 장애로 12월 31일 오후 1시 이후 평가가 일시 중단되고있으며,<br>
-                시스템 복구 후 평가 중단 기간만큼 평가 기간을 연장할 예정입니다.<br>
+                시스템 복구가 완료되어 현재 모든 평가가 정상적으로 진행되고 있습니다.<br>
+                최종 제출 마감일은 기존 1월 2일에서 <b>1월 4일</b>로 연장되었습니다.<br>
                 자세한 사항은 Q&A를 확인해 주시기 바랍니다.
             </p>
             <form name="pop_form0">
