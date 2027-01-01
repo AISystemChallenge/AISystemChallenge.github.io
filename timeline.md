@@ -10,11 +10,11 @@ excerpt:
 <table class="table table-sm" style="width: 100%;">
     <tr>
         <td>1차 온라인</td>
-        <td>2026년 12월 1일 (화) 14:00 ~ 2027년 1월 2일 (토) 23:59:59</td>
+        <td>2026년 12월 1일 (화) 14:00 ~ 2027년 1월 <del>2일 (토)</del> → <strong>4일 (월) 23:59:59</strong></td>
     </tr>
     <tr>
         <td>&emsp;1차 제출 마감</td>
-        <td>2027년 1월 2일 (토) 23:59:59</td>
+        <td>2027년 1월 <del>2일 (토)</del> → <strong>4일 (월) 23:59:59</strong></td>
     </tr>
     <tr>
         <td>&emsp;1차 결과 발표</td>
@@ -23,8 +23,8 @@ excerpt:
     <tr>
         <td>&emsp;※ <a href="https://aisystemchallenge.github.io/leaderboard/">성능 평가 및 리더보드 운영</a></td>
         <td style="font-size: 90%;">
-            공&emsp;개 : 2026년 12월 10일(목) 10:00 ~ 2026년 12월 <del>20일(일)</del> → <strong>27일(일) 23:59:59</strong><br>
-            비공개 : 2026년 12월 <del>21일(월)</del> → <strong>28일(월) 00:00</strong> ~ 2027년 1월 2일(토) 23:59:59
+            공&emsp;개 : 2026년 12월 10일(목) 10:00 ~ 2026년 12월 27일(일) 23:59:59<br>
+            비공개 : 2026년 12월 28일(월) 00:00 ~ 2027년 1월 <del>2일(토)</del> → <strong>4일(월) 23:59:59</strong>
         </td>
     </tr>
     <tr>
