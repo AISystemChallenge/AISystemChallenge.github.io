@@ -47,11 +47,11 @@ excerpt:
 <table class="table table-sm" style="width: 100%;">
     <tr>
         <td>Stage 1 (Online)</td>
-        <td>Dec. 1, 2026 (Tue) 14:00 ~ Jan. 2, 2027 (Sat) 23:59:59</td>
+        <td>Dec. 1, 2026 (Tue) 14:00 ~ Jan. <del>2, 2027 (Sat)</del> → <strong>4, 2027 (Mon) 23:59:59</strong></td>
     </tr>
     <tr>
         <td>&emsp;Stage 1 Submission Deadline</td>
-        <td>Jan. 2, 2027 (Sat) 23:59:59</td>
+        <td>Jan. <del>2, 2027 (Sat)</del> → <strong>4, 2027 (Mon) 23:59:59</strong></td>
     </tr>
     <tr>
         <td>&emsp;Stage 1 Results Announcement</td>
@@ -60,8 +60,8 @@ excerpt:
     <tr>
         <td>&emsp;※ <a href="https://aisystemchallenge.github.io/leaderboard/">Performance Evaluation and Leaderboard Operations</a></td>
         <td style="font-size: 90%;">
-            Public: Dec. 10, 2026 (Thu) 10:00 ~ Dec. <del>20, 2026 (Sun)</del> → <strong>27, 2026 (Sun) 23:59:59</strong><br>
-            Private: Dec. <del>21, 2026 (Mon)</del> → <strong>28, 2026 (Mon) 00:00</strong> ~ Jan. 2, 2027 (Sat) 23:59:59
+            Public: Dec. 10, 2026 (Thu) 10:00 ~ Dec. 27, 2026 (Sun) 23:59:59<br>
+            Private: Dec. 28, 2026 (Mon) 00:00 ~ Jan. <del>2, 2027 (Sat)</del> → <strong>4, 2027 (Mon) 23:59:59</strong>
         </td>
     </tr>
     <tr>
